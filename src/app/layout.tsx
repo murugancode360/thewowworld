@@ -5,7 +5,9 @@ import Navbar from "./Navbar";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
 import { AuthModalProvider } from "@/context/AuthModalContext";
-import { AuthModal } from "@/components/Login";
+import { CartProvider } from "@/context/CartContext";
+import { AgentModeProvider } from "@/context/AgentModeContext";
+import AppShell from "@/components/AppShell";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -108,12 +110,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body suppressHydrationWarning className="min-h-screen flex flex-col bg-white text-zinc-900 font-sans">
         <AuthModalProvider>
-          <SmoothScroll>
-            <Navbar />
-            <main id="main-content" className="flex-1 -mt-[2vh] flex flex-col relative w-full">{children}</main>
-            <Footer />
-          </SmoothScroll>
-          <AuthModal />
+          <AgentModeProvider>
+            <CartProvider>
+              <AppShell>{children}</AppShell>
+            </CartProvider>
+          </AgentModeProvider>
         </AuthModalProvider>
       </body>
     </html>

@@ -3,6 +3,9 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { Icon } from "@iconify/react";
+import { useAuthModal } from "@/context/AuthModalContext";
+
+const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000/wow";
 
 interface SigninProps {
   onSwitchToSignup?: () => void;
@@ -15,14 +18,17 @@ export default function Signin({
   onSwitchToForgotPassword,
   onSuccess,
 }: SigninProps) {
+  const { setAuthSession } = useAuthModal();
   const [showPassword, setShowPassword] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
+  const [errorMsg, setErrorMsg] = useState("");
   const [formData, setFormData] = useState({
     emailId: "",
     password: "",
   });
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setErrorMsg("");
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
@@ -33,14 +39,38 @@ export default function Signin({
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setErrorMsg("");
+    if (!formData.emailId.trim() || !formData.password) {
+      setErrorMsg("Please enter your email and password.");
+      return;
+    }
+
     setIsLoading(true);
-    // UI mock simulation
-    setTimeout(() => {
-      setIsLoading(false);
+    try {
+      const res = await fetch(`${API_BASE}/auth/login`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email: formData.emailId.trim(),
+          password: formData.password,
+        }),
+      });
+
+      const data = await res.json();
+      if (!res.ok) {
+        setErrorMsg(data.detail || "Invalid email or password.");
+        return;
+      }
+
+      setAuthSession(data.user, data.access_token);
       if (onSuccess) onSuccess();
-    }, 800);
+    } catch {
+      setErrorMsg("Unable to reach authentication server. Please try again.");
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   return (
@@ -94,6 +124,12 @@ export default function Signin({
         className="flex-1 flex flex-col justify-center gap-[1.1vw] mt-[0.5vw]"
         noValidate
       >
+        {errorMsg && (
+          <div className="text-[clamp(11px,0.78vw,13px)] text-red-600 bg-red-50 border border-red-200 rounded-[0.6vw] px-[0.8vw] py-[0.45vw]">
+            {errorMsg}
+          </div>
+        )}
+
         {/* Email Address */}
         <div className="relative">
           <div className="absolute inset-y-0 left-0 pl-[0.9vw] flex items-center pointer-events-none text-gray-400">
@@ -172,45 +208,6 @@ export default function Signin({
                 <Icon icon="lucide:arrow-right" className="w-[1vw] h-[1vw]" />
               </>
             )}
-          </button>
-        </div>
-
-        {/* 4. Divider */}
-        <div className="relative text-center my-[0.2vw]">
-          <div className="absolute inset-0 flex items-center">
-            <div className="w-full border-t border-gray-100" />
-          </div>
-          <span className="relative px-[0.6vw] bg-white text-[clamp(11px,0.78vw,13px)] text-gray-400 font-medium">
-            or continue with
-          </span>
-        </div>
-
-        {/* 5. Google Login Button */}
-        <div>
-          <button
-            type="button"
-            disabled={isLoading}
-            className="w-full py-[0.65vw] px-[0.8vw] bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 text-[clamp(12px,0.8vw,14px)] font-medium rounded-[0.7vw] transition-colors flex items-center justify-center gap-[0.5vw] shadow-xs disabled:opacity-50 cursor-pointer"
-          >
-            <svg className="w-[1.1vw] h-[1.1vw] min-w-[16px] min-h-[16px]" viewBox="0 0 24 24">
-              <path
-                fill="#4285F4"
-                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
-              />
-              <path
-                fill="#34A853"
-                d="M12 23c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3 0-5.5-2.4-6.4-5.2L1.9 16C3.7 19.7 7.5 23 12 23z"
-              />
-              <path
-                fill="#FBBC05"
-                d="M5.6 14.8c-.3-.8-.4-1.8-.4-2.8s.1-2 .4-2.8L1.9 6.3C.7 8.7 0 10.3 0 12s.7 3.3 1.9 5.7l3.7-2.9z"
-              />
-              <path
-                fill="#EA4335"
-                d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
-              />
-            </svg>
-            <span>Sign-in with Google</span>
           </button>
         </div>
       </form>
