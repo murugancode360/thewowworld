@@ -74,7 +74,7 @@ export default function AuthCard({ initialMode = "signin", onSuccess }: AuthCard
       <div className={`flip-card-inner w-full h-full ${isFlipped ? "is-flipped" : ""}`}>
         {/* Front Side */}
         <div
-          className={`flip-card-face flip-card-front relative bg-white px-[3vw] py-[2.2vw] flex flex-col justify-between ${
+          className={`flip-card-face flip-card-front relative bg-white px-5 py-5 md:px-[3vw] md:py-[2.2vw] flex flex-col justify-between ${
             isFlipped ? "pointer-events-none" : "pointer-events-auto"
           }`}
         >
@@ -83,7 +83,7 @@ export default function AuthCard({ initialMode = "signin", onSuccess }: AuthCard
 
         {/* Back Side */}
         <div
-          className={`flip-card-face flip-card-back relative bg-white px-[3vw] py-[2.2vw] flex flex-col justify-between ${
+          className={`flip-card-face flip-card-back relative bg-white px-5 py-5 md:px-[3vw] md:py-[2.2vw] flex flex-col justify-between ${
             !isFlipped ? "pointer-events-none" : "pointer-events-auto"
           }`}
         >
