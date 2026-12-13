@@ -165,15 +165,34 @@ export default function HomeHeroSection() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/10" />
       </div>
 
+      {/* Mobile Background Airplane Animation (runs behind hero text on mobile) */}
+      <div
+        className={`md:hidden absolute top-20 -right-12 w-[78vw] max-w-[360px] h-auto z-10 pointer-events-none transition-all duration-1100 ease-out ${
+          showAirplane
+            ? "opacity-40 translate-x-0 translate-y-0 scale-100 animate-airplane-flight"
+            : "opacity-0 -translate-x-24 -translate-y-8 scale-75"
+        }`}
+      >
+        <Image
+          src="/Home/hero/flight.webp"
+          alt="The Wow World Airplane"
+          width={620}
+          height={380}
+          priority
+          className="object-contain drop-shadow-2xl"
+          unoptimized
+        />
+      </div>
+
       {/* Main Hero Container */}
-      <div className="relative z-10 w-full px-[3.5vw] pt-[4vh] flex flex-col justify-between">
+      <div className="relative z-10 w-full px-5 pt-6 pb-10 md:px-[3.5vw] md:pt-[4vh] md:pb-0 flex flex-col justify-between">
         {/* Upper Content Area: Left Content + Airplane + Right Polaroids */}
-        <div className="relative w-full flex items-start justify-between gap-[2vw]">
+        <div className="relative w-full flex flex-col md:flex-row items-start justify-between gap-6 md:gap-[2vw]">
           {/* Left Hero Column */}
-          <div className="w-[58%] flex flex-col items-start z-30">
+          <div className="w-full md:w-[58%] flex flex-col items-start z-30">
             {/* Top Script Doodle: New Horizons Same You */}
             <div
-              className={`relative h-[17vh] mb-[0.5vh] transition-all duration-700 ease-out ${
+              className={`relative h-14 sm:h-16 md:h-[17vh] mb-2 md:mb-[0.5vh] transition-all duration-700 ease-out ${
                 showDoodleTop ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-4"
               }`}
             >
@@ -189,37 +208,37 @@ export default function HomeHeroSection() {
             </div>
 
             {/* Main Headline with Typewriter Animation */}
-            <h1 className="flex flex-col items-start leading-none tracking-tight font-extrabold text-white drop-shadow-md mt-[.3vh]">
+            <h1 className="flex flex-col items-start leading-none tracking-tight font-extrabold text-white drop-shadow-md mt-1 md:mt-[.3vh]">
               {/* Line 1: Your Next */}
-              <span className="text-[4vw] font-bold text-white leading-[1.05] min-h-[4.2vw] flex items-center">
+              <span className="text-4xl sm:text-5xl md:text-[4vw] font-bold text-white leading-[1.05] min-h-[2.6rem] md:min-h-[4.2vw] flex items-center">
                 {typedLine1}
                 {renderCursor(1)}
               </span>
 
               {/* Line 2: Adventure (Gradient) */}
-              <span className="text-[6vw] font-black text-transparent bg-clip-text bg-gradient-to-r from-[#FFA0C5] via-[#FF4085] to-[#F51666] leading-[0.92] tracking-tight my-[0.2vh] drop-shadow-[0_4px_12px_rgba(0,0,0,0.55)] min-h-[5.8vw] flex items-center">
+              <span className="text-5xl sm:text-6xl md:text-[6vw] font-black text-transparent bg-clip-text bg-gradient-to-r from-[#FFA0C5] via-[#FF4085] to-[#F51666] leading-[0.95] md:leading-[0.92] tracking-tight my-1 md:my-[0.2vh] drop-shadow-[0_4px_12px_rgba(0,0,0,0.55)] min-h-[3.2rem] md:min-h-[5.8vw] flex items-center">
                 {typedLine2}
                 {renderCursor(2)}
               </span>
 
               {/* Line 3: Starts Here */}
-              <span className="text-[4vw] font-bold text-white leading-[1.05] min-h-[4.2vw] flex items-center">
+              <span className="text-4xl sm:text-5xl md:text-[4vw] font-bold text-white leading-[1.05] min-h-[2.6rem] md:min-h-[4.2vw] flex items-center">
                 {typedLine3}
                 {renderCursor(3)}
               </span>
             </h1>
 
             {/* Subheadline Description with Smooth Typewriter Effect */}
-            <p className="mt-[1.8vh] text-white/90 text-[1.1vw] max-w-[32vw] font-normal leading-relaxed text-shadow-sm min-h-[3.6vh]">
+            <p className="mt-4 md:mt-[1.8vh] text-white/90 text-sm sm:text-base md:text-[1.1vw] max-w-md md:max-w-[32vw] font-normal leading-relaxed text-shadow-sm min-h-[3rem] md:min-h-[3.6vh]">
               {typedDesc}
               {renderCursor(4)}
             </p>
 
             {/* Features Row: Appears One by One */}
-            <div className="mt-[5vh] flex items-center gap-[1.8vw] text-[0.85vw] font-semibold text-white">
+            <div className="mt-6 md:mt-[5vh] flex flex-wrap md:flex-nowrap items-center gap-4 md:gap-[1.8vw] text-xs sm:text-sm md:text-[0.85vw] font-semibold text-white">
               {/* Feature 1: Global Destinations */}
               <div
-                className={`flex items-center gap-[0.7vw] transition-all duration-600 ease-out ${
+                className={`flex items-center gap-2 md:gap-[0.7vw] transition-all duration-600 ease-out ${
                   showFeature1 ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"
                 }`}
               >
@@ -228,7 +247,7 @@ export default function HomeHeroSection() {
                   alt="Global Destinations"
                   width={32}
                   height={32}
-                  className="w-[2.2vw] h-[2.2vw] object-contain"
+                  className="w-6 h-6 md:w-[2.2vw] md:h-[2.2vw] object-contain"
                 />
                 <div className="flex flex-col leading-tight">
                   <span>Global</span>
@@ -237,14 +256,14 @@ export default function HomeHeroSection() {
               </div>
 
               <div
-                className={`h-[6vh] w-[1px] bg-white/35 transition-opacity duration-500 ${
+                className={`hidden sm:block h-8 md:h-[6vh] w-[1px] bg-white/35 transition-opacity duration-500 ${
                   showFeature2 ? "opacity-100" : "opacity-0"
                 }`}
               />
 
               {/* Feature 2: Safe & Reliable Travel */}
               <div
-                className={`flex items-center gap-[0.7vw] transition-all duration-600 ease-out ${
+                className={`flex items-center gap-2 md:gap-[0.7vw] transition-all duration-600 ease-out ${
                   showFeature2 ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"
                 }`}
               >
@@ -253,7 +272,7 @@ export default function HomeHeroSection() {
                   alt="Safe & Reliable Travel"
                   width={32}
                   height={32}
-                  className="w-[2.2vw] h-[2.2vw] object-contain"
+                  className="w-6 h-6 md:w-[2.2vw] md:h-[2.2vw] object-contain"
                 />
                 <div className="flex flex-col leading-tight">
                   <span>Safe &amp; Reliable</span>
@@ -262,14 +281,14 @@ export default function HomeHeroSection() {
               </div>
 
               <div
-                className={`h-[6vh] w-[1px] bg-white/35 transition-opacity duration-500 ${
+                className={`hidden sm:block h-8 md:h-[6vh] w-[1px] bg-white/35 transition-opacity duration-500 ${
                   showFeature3 ? "opacity-100" : "opacity-0"
                 }`}
               />
 
               {/* Feature 3: 24/7 Support */}
               <div
-                className={`flex items-center gap-[0.7vw] transition-all duration-600 ease-out ${
+                className={`flex items-center gap-2 md:gap-[0.7vw] transition-all duration-600 ease-out ${
                   showFeature3 ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"
                 }`}
               >
@@ -278,7 +297,7 @@ export default function HomeHeroSection() {
                   alt="24/7 Support"
                   width={32}
                   height={32}
-                  className="w-[2.2vw] h-[2.2vw] object-contain"
+                  className="w-6 h-6 md:w-[2.2vw] md:h-[2.2vw] object-contain"
                 />
                 <div className="flex flex-col leading-tight">
                   <span>24/7</span>
@@ -296,13 +315,13 @@ export default function HomeHeroSection() {
               <Link
                 href="/explore"
                 onClick={() => scrollToPageTop(true)}
-                className="mt-[3.5vh] relative overflow-hidden px-[1.6vw] py-[0.65vw] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white font-extrabold text-[1vw] rounded-lg border border-white/40 hover:border-white/70 shadow-[0_8px_25px_rgba(0,0,0,0.2)] hover:shadow-[0_0_25px_rgba(255,255,255,0.4)] flex items-center gap-[0.6vw] transition-all duration-300 hover:scale-105 group cursor-pointer z-20 inline-flex"
+                className="mt-6 md:mt-[3.5vh] relative overflow-hidden px-5 py-2.5 md:px-[1.6vw] md:py-[0.65vw] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white font-extrabold text-sm md:text-[1vw] rounded-lg border border-white/40 hover:border-white/70 shadow-[0_8px_25px_rgba(0,0,0,0.2)] hover:shadow-[0_0_25px_rgba(255,255,255,0.4)] flex items-center gap-2 md:gap-[0.6vw] transition-all duration-300 hover:scale-105 group cursor-pointer z-20 inline-flex"
               >
                 {/* Infinite Silver Metallic Shimmer Wave Sweep (Left to Right) */}
                 <span className="absolute top-0 bottom-0 left-0 w-[40%] bg-gradient-to-r from-transparent via-white/50 to-transparent animate-silver-shine pointer-events-none" />
 
                 <span className="relative z-10 tracking-wide drop-shadow-sm">Explore Packages</span>
-                <Icon icon="lucide:arrow-right" className="relative z-10 w-[1.2vw] h-[1.2vw] text-white" />
+                <Icon icon="lucide:arrow-right" className="relative z-10 w-4 h-4 md:w-[1.2vw] md:h-[1.2vw] text-white" />
               </Link>
             </div>
 
@@ -316,14 +335,14 @@ export default function HomeHeroSection() {
                   window.scrollTo({ top: window.innerHeight, behavior: "smooth" });
                 }
               }}
-              className={`mt-[6vh] flex items-center gap-[0.7vw] group cursor-pointer z-20 transition-all duration-700 ease-out ${
+              className={`mt-8 md:mt-[6vh] flex items-center gap-3 md:gap-[0.7vw] group cursor-pointer z-20 transition-all duration-700 ease-out ${
                 showScrollIndicator ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"
               }`}
             >
-              <div className="w-[2.2vw] h-[2.2vw] rounded-full border border-white/40 bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white/20 transition-all shadow-md">
-                <Icon icon="lucide:arrow-down" className="w-[1.4vw] h-[1.4vw] animate-bounce" />
+              <div className="w-8 h-8 md:w-[2.2vw] md:h-[2.2vw] rounded-full border border-white/40 bg-white/10 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white/20 transition-all shadow-md">
+                <Icon icon="lucide:arrow-down" className="w-4 h-4 md:w-[1.4vw] md:h-[1.4vw] animate-bounce" />
               </div>
-              <div className="relative h-[6vh]">
+              <div className="relative h-7 md:h-[6vh]">
                 <Image
                   src="/Home/hero/scroll_to_explore.svg"
                   alt="Scroll to explore more"
@@ -336,8 +355,8 @@ export default function HomeHeroSection() {
             </div>
           </div>
 
-          {/* Right Column: Floating 3D Red Airplane & Polaroid Cards */}
-          <div className="w-[40%] relative flex flex-col items-center justify-center min-h-[50vh]">
+          {/* Right Column: Floating 3D Red Airplane & Polaroid Cards (Desktop) */}
+          <div className="hidden md:flex w-[40%] relative flex-col items-center justify-center min-h-[50vh]">
             {/* Center Floating 3D Red Airplane with Flight Swoop entrance */}
             <div
               className={`absolute top-[10vh] -left-[15vw] w-[38vw] h-auto z-10 pointer-events-none transition-all duration-1100 ease-out ${
@@ -472,9 +491,9 @@ export default function HomeHeroSection() {
           </div>
         </div>
 
-        {/* Bottom Right Annotation */}
+        {/* Bottom Right Annotation (Desktop) */}
         <div
-          className={`absolute right-[9vw] bottom-[5vh] z-20 transition-all duration-700 ease-out ${
+          className={`hidden md:block absolute right-[9vw] bottom-[5vh] z-20 transition-all duration-700 ease-out ${
             showMomentsDoodle ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >

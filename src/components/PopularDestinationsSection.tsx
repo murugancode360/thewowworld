@@ -210,7 +210,7 @@ export default function PopularDestinationsSection() {
     <section
       id="popular-destinations-section"
       ref={sectionRef}
-      className="relative w-full min-h-screen lg:h-screen lg:max-h-screen bg-[#FFF0F4] py-6 sm:py-8 md:py-[4vh] px-3 sm:px-6 md:px-[3vw] overflow-hidden flex flex-col justify-center items-center gap-6 sm:gap-8 md:gap-10 select-none z-10"
+      className="relative w-full py-10 md:py-[4vh] md:min-h-screen lg:h-screen lg:max-h-screen bg-[#FFF0F4] px-4 sm:px-6 md:px-[3vw] overflow-hidden flex flex-col justify-center items-center gap-6 sm:gap-8 md:gap-10 select-none z-10"
     >
       {/* Background Graphic Stream (section2bg.webp) with Soft Faded Edge Blends */}
       <div className="absolute inset-0 w-full h-full pointer-events-none z-0">
@@ -231,7 +231,7 @@ export default function PopularDestinationsSection() {
         <div className="relative flex flex-col items-center justify-center mb-2 sm:mb-3 md:mb-4 w-full">
           {/* Faded Background Text with Dramatic Zoom, Blur & Fade */}
           <h2
-            className={`text-[clamp(48px,7.5vw,130px)] font-black text-[#FFB6C1] tracking-normal italic leading-none select-none [mask-image:linear-gradient(to_bottom,rgba(0,0,0,1)_40%,rgba(0,0,0,0.15)_85%,rgba(0,0,0,0)_100%)] [-webkit-mask-image:linear-gradient(to_bottom,rgba(0,0,0,1)_40%,rgba(0,0,0,0.15)_85%,rgba(0,0,0,0)_100%)] transition-all duration-900 ease-out ${
+            className={`text-[clamp(44px,7.5vw,130px)] font-black text-[#FFB6C1] tracking-normal italic leading-none select-none [mask-image:linear-gradient(to_bottom,rgba(0,0,0,1)_40%,rgba(0,0,0,0.15)_85%,rgba(0,0,0,0)_100%)] [-webkit-mask-image:linear-gradient(to_bottom,rgba(0,0,0,1)_40%,rgba(0,0,0,0.15)_85%,rgba(0,0,0,0)_100%)] transition-all duration-900 ease-out ${
               titleVisible
                 ? "opacity-100 scale-100 translate-y-0 blur-none"
                 : "opacity-0 scale-90 translate-y-6 blur-sm"
@@ -242,20 +242,20 @@ export default function PopularDestinationsSection() {
 
           {/* Foreground Script Title with Elastic Spring Entrance */}
           <div
-            className={`absolute top-[8%] left-[50%] transform -translate-x-[50%] whitespace-nowrap flex items-center gap-2 z-20 transition-all duration-900 ease-[cubic-bezier(0.34,1.56,0.64,1)] ${
+            className={`relative sm:absolute sm:top-[8%] sm:left-[50%] sm:transform sm:-translate-x-[50%] -mt-6 sm:mt-0 whitespace-nowrap flex items-center justify-center gap-2 z-20 transition-all duration-900 ease-[cubic-bezier(0.34,1.56,0.64,1)] ${
               titleVisible
-                ? "opacity-100 -translate-y-[50%] scale-100 rotate-0"
-                : "opacity-0 -translate-y-[110%] scale-75 -rotate-6"
+                ? "opacity-100 sm:-translate-y-[50%] scale-100 rotate-0"
+                : "opacity-0 sm:-translate-y-[110%] scale-75 -rotate-6"
             }`}
           >
-            <span className="text-[clamp(28px,4.5vw,72px)] font-bold text-[#141416]/80 italic font-serif tracking-tight drop-shadow-sm">
+            <span className="text-[clamp(28px,4.5vw,72px)] font-bold text-[#141416]/85 italic font-serif tracking-tight drop-shadow-sm">
               Top Travel
             </span>
           </div>
 
           {/* Subtitle (Next Line): Fades in smoothly after the title */}
           <p
-            className={`absolute -bottom-[14%] sm:-bottom-[10%] left-[50%] transform -translate-x-[50%] z-20 text-[clamp(12px,1.2vw,16px)] text-gray-600 font-semibold tracking-wide whitespace-nowrap transition-all duration-700 ease-out ${
+            className={`relative sm:absolute sm:-bottom-[10%] sm:left-[50%] sm:transform sm:-translate-x-[50%] mt-2 sm:mt-0 z-20 text-[clamp(12px,1.2vw,16px)] text-gray-600 font-semibold tracking-wide sm:whitespace-nowrap px-4 transition-all duration-700 ease-out ${
               subtitleVisible
                 ? "opacity-100 translate-y-0 blur-none"
                 : "opacity-0 translate-y-4 blur-xs"

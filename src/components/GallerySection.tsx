@@ -665,7 +665,7 @@ export default function GallerySection() {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full h-[94vh] min-h-[94vh] max-h-[94vh] bg-[#FFF0F5] overflow-hidden flex flex-col items-center justify-center px-[5vw] py-[2.5vh] gap-[1.5vh] z-20 select-none"
+      className="relative w-full py-10 px-4 md:h-[94vh] md:min-h-[94vh] md:max-h-[94vh] bg-[#FFF0F5] overflow-hidden flex flex-col items-center justify-center md:px-[5vw] md:py-[2.5vh] gap-6 md:gap-[1.5vh] z-20 select-none"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -726,16 +726,16 @@ export default function GallerySection() {
         className="relative z-20 flex flex-col items-center justify-center text-center"
       >
         {/* Minimal Subtitle: Sample 4 Style (Slate Gray Color) */}
-        <div className="flex items-center gap-[0.8vw] mb-[0.6vh]">
-          <div className="w-[2.5vw] h-[1px] bg-gradient-to-r from-transparent to-slate-400" />
-          <span className="text-[1.1vw] font-extrabold uppercase tracking-[0.15em] text-slate-500">
+        <div className="flex items-center gap-3 md:gap-[0.8vw] mb-1.5 md:mb-[0.6vh]">
+          <div className="w-8 md:w-[2.5vw] h-[1px] bg-gradient-to-r from-transparent to-slate-400" />
+          <span className="text-xs md:text-[1.1vw] font-extrabold uppercase tracking-[0.15em] text-slate-500">
             Now Showcasing
           </span>
-          <div className="w-[2.5vw] h-[1px] bg-gradient-to-l from-transparent to-slate-400" />
+          <div className="w-8 md:w-[2.5vw] h-[1px] bg-gradient-to-l from-transparent to-slate-400" />
         </div>
 
         {/* POPULAR LANDMARKS with Top-to-Bottom Faded Depth Effect */}
-        <h2 className="text-[4.2vw] font-bold tracking-tight leading-none uppercase font-sans drop-shadow-sm">
+        <h2 className="text-3xl sm:text-4xl md:text-[4.2vw] font-bold tracking-tight leading-none uppercase font-sans drop-shadow-sm">
           <span className="bg-clip-text text-transparent bg-gradient-to-b from-[#1E293B]/70 via-[#1E293B] to-[#0F172A]">
             POPULAR{" "}
           </span>
@@ -746,9 +746,9 @@ export default function GallerySection() {
       </div>
 
       {/* MAIN CONTENT ROW: Left Showcase Image + Right Content */}
-      <div className="relative w-full flex items-center justify-center gap-[3.5vw] z-10 mt-[2vh]">
+      <div className="relative w-full flex flex-col md:flex-row items-center justify-center gap-6 md:gap-[3.5vw] z-10 mt-2 md:mt-[2vh]">
 
-        {/* LEFT COLUMN: Clean Leaf/Arc Shape (Top-Left & Bottom-Right Curves) using Viewport Units */}
+        {/* LEFT COLUMN: Clean Leaf/Arc Shape */}
         <div
           style={{
             transform: imageVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 70px, 0) scale(0.65)",
@@ -756,7 +756,7 @@ export default function GallerySection() {
             filter: imageVisible ? "blur(0px)" : "blur(8px)",
             transition: "transform 0.95s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.85s ease-out, filter 0.75s ease-out",
           }}
-          className="relative w-[34vw] h-[34vw] flex-shrink-0 z-10 rounded-tl-[8vw] rounded-br-[8vw] rounded-tr-[2vw] rounded-bl-[2vw] overflow-hidden shadow-[0_2vw_4vw_rgba(255,42,117,0.25)] group"
+          className="relative w-full max-w-[320px] h-[250px] md:max-w-none md:w-[34vw] md:h-[34vw] flex-shrink-0 z-10 rounded-tl-3xl rounded-br-3xl rounded-tr-xl rounded-bl-xl md:rounded-tl-[8vw] md:rounded-br-[8vw] md:rounded-tr-[2vw] md:rounded-bl-[2vw] overflow-hidden shadow-[0_2vw_4vw_rgba(255,42,117,0.25)] group"
         >
           {/* Inner Canvas Box / Fallback Image */}
           {hasWebGL ? (
@@ -779,7 +779,7 @@ export default function GallerySection() {
 
           {/* Floating Top-Right Counter Badge */}
           <div
-            className={`absolute top-[1.5vh] right-[1.2vw] z-20 flex items-center gap-[0.5vw] px-[1vw] py-[0.5vh] rounded-full bg-black/40 backdrop-blur-md border border-white/20 text-white text-[0.8vw] font-bold tracking-widest shadow-lg pointer-events-none transition-all duration-500 delay-200 ease-out ${
+            className={`absolute top-3 right-3 md:top-[1.5vh] md:right-[1.2vw] z-20 flex items-center gap-1 md:gap-[0.5vw] px-2.5 py-1 md:px-[1vw] md:py-[0.5vh] rounded-full bg-black/40 backdrop-blur-md border border-white/20 text-white text-xs md:text-[0.8vw] font-bold tracking-widest shadow-lg pointer-events-none transition-all duration-500 delay-200 ease-out ${
               imageVisible ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-2"
             }`}
           >
@@ -792,13 +792,13 @@ export default function GallerySection() {
 
           {/* Floating Bottom-Left Landmark Title Glass Chip */}
           <div
-            className={`absolute bottom-[2vh] left-[1.5vw] z-20 px-[1.2vw] py-[0.8vh] rounded-2xl bg-black/45 backdrop-blur-md border border-white/20 text-white shadow-xl flex items-center gap-[0.6vw] pointer-events-none transition-all duration-500 delay-200 ease-out ${
+            className={`absolute bottom-3 left-3 md:bottom-[2vh] md:left-[1.5vw] z-20 px-3 py-1.5 md:px-[1.2vw] md:py-[0.8vh] rounded-2xl bg-black/45 backdrop-blur-md border border-white/20 text-white shadow-xl flex items-center gap-1.5 md:gap-[0.6vw] pointer-events-none transition-all duration-500 delay-200 ease-out ${
               imageVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"
             }`}
           >
             <span
               key={`chip-${categoryIndex}-${itemIndex}`}
-              className="text-[0.9vw] font-bold tracking-wide drop-shadow inline-block"
+              className="text-xs md:text-[0.9vw] font-bold tracking-wide drop-shadow inline-block"
             >
               {currentLandmark.title}
             </span>
@@ -806,7 +806,7 @@ export default function GallerySection() {
         </div>
 
         {/* RIGHT SIDE CONTAINER: Hierarchy ordered per user specs */}
-        <div className="relative flex flex-col justify-around h-[34vw] flex-1 max-w-[48vw] z-20">
+        <div className="relative flex flex-col justify-around h-auto md:h-[34vw] w-full md:flex-1 md:max-w-[48vw] z-20">
 
           <div className="flex flex-col items-start w-full">
             {/* 1. CATEGORY TITLE WITH CHEVRON BUTTONS */}
@@ -817,12 +817,12 @@ export default function GallerySection() {
                 filter: categoryVisible ? "blur(0px)" : "blur(6px)",
                 transition: "transform 0.85s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.75s ease-out, filter 0.65s ease-out",
               }}
-              className="flex flex-col w-full max-w-[46vw] pr-[0.5vw] mb-[2.5vh]"
+              className="flex flex-col w-full md:max-w-[46vw] md:pr-[0.5vw] mb-3 md:mb-[2.5vh]"
             >
-              <div className="flex items-center justify-between w-full pr-[10%]">
+              <div className="flex items-center justify-between w-full md:pr-[10%]">
                 <h3
                   key={`cat-${categoryIndex}`}
-                  className="text-[2.6vw] font-bold tracking-wide leading-none uppercase font-sans truncate max-w-[38vw] flex flex-wrap gap-x-[0.35vw] text-transparent bg-clip-text bg-gradient-to-r from-[#FC0780] via-[#FB352E] to-[#F6AB03]"
+                  className="text-lg sm:text-xl md:text-[2.6vw] font-bold tracking-wide leading-tight uppercase font-sans truncate max-w-[75%] md:max-w-[38vw] flex flex-wrap gap-x-1 md:gap-x-[0.35vw] text-transparent bg-clip-text bg-gradient-to-r from-[#FC0780] via-[#FB352E] to-[#F6AB03]"
                 >
                   {currentCategory.title.split(" ").map((word, i) => (
                     <span
@@ -867,7 +867,7 @@ export default function GallerySection() {
                 filter: titleVisible ? "blur(0px)" : "blur(6px)",
                 transition: "transform 0.85s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.75s ease-out, filter 0.65s ease-out",
               }}
-              className="text-[2vw] font-semibold tracking-wide leading-none drop-shadow-sm mb-[1vh] flex flex-wrap gap-x-[0.35vw]"
+              className="text-xl sm:text-2xl md:text-[2vw] font-semibold tracking-wide leading-tight drop-shadow-sm mb-1.5 md:mb-[1vh] flex flex-wrap gap-x-1 md:gap-x-[0.35vw]"
             >
               {currentLandmark.title.split(" ").map((word, i) => (
                 <span
@@ -891,9 +891,9 @@ export default function GallerySection() {
                 transition: "transform 0.75s ease-out, opacity 0.65s ease-out",
                 animation: `slideRight 0.35s ease-out backwards`,
               }}
-              className="flex items-center gap-[0.5vw] text-[#FF2A75] text-[1vw] font-bold tracking-wide uppercase mb-[0.6vh]"
+              className="flex items-center gap-1.5 md:gap-[0.5vw] text-[#FF2A75] text-xs md:text-[1vw] font-bold tracking-wide uppercase mb-1 md:mb-[0.6vh]"
             >
-              <Icon icon="ph:map-pin-fill" className="w-[0.9vw] h-[0.9vw]" />
+              <Icon icon="ph:map-pin-fill" className="w-3.5 h-3.5 md:w-[0.9vw] md:h-[0.9vw]" />
               <span>{currentLandmark.location}</span>
             </div>
 
@@ -905,7 +905,7 @@ export default function GallerySection() {
                 opacity: detailsVisible ? 1 : 0,
                 transition: "transform 0.75s ease-out, opacity 0.65s ease-out",
               }}
-              className="text-[1.05vw] text-gray-700 font-medium leading-relaxed max-w-[32vw] mt-[2vh] flex flex-wrap gap-x-[0.25vw]"
+              className="text-sm md:text-[1.05vw] text-gray-700 font-medium leading-relaxed max-w-full md:max-w-[32vw] mt-2 md:mt-[2vh] flex flex-wrap gap-x-1 md:gap-x-[0.25vw]"
             >
               {currentLandmark.description.split(" ").map((word, i) => (
                 <span
@@ -927,31 +927,31 @@ export default function GallerySection() {
                 opacity: detailsVisible ? 1 : 0,
                 transition: "transform 0.85s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.75s ease-out",
               }}
-              className="flex items-center gap-[1vw] mt-[1.5vh]"
+              className="flex flex-wrap items-center gap-2.5 md:gap-[1vw] mt-4 md:mt-[1.5vh]"
             >
               <Link
                 href="/explore/50-things-to-do-in-dubai"
                 onClick={() => scrollToPageTop(true)}
-                className="px-[1.6vw] py-[0.7vw] bg-[#FF2A75] text-white font-extrabold text-[0.95vw] rounded-full shadow-[0_0.5vw_1.5vw_rgba(255,42,117,0.35)] hover:shadow-[0_0.8vw_2vw_rgba(255,42,117,0.5)] hover:scale-105 transition-all duration-300 flex items-center gap-[0.5vw] cursor-pointer group"
+                className="px-4 py-2 md:px-[1.6vw] md:py-[0.7vw] bg-[#FF2A75] text-white font-extrabold text-xs md:text-[0.95vw] rounded-full shadow-[0_0.5vw_1.5vw_rgba(255,42,117,0.35)] hover:shadow-[0_0.8vw_2vw_rgba(255,42,117,0.5)] hover:scale-105 transition-all duration-300 flex items-center gap-1.5 md:gap-[0.5vw] cursor-pointer group"
               >
                 <span>Explore Attraction</span>
-                <Icon icon="lucide:arrow-right" className="w-[1vw] h-[1vw] group-hover:translate-x-1 transition-transform" />
+                <Icon icon="lucide:arrow-right" className="w-3.5 h-3.5 md:w-[1vw] md:h-[1vw] group-hover:translate-x-1 transition-transform" />
               </Link>
 
               <Link
                 href="/plan-trip"
                 onClick={() => scrollToPageTop(true)}
-                className="px-[1.6vw] py-[0.7vw] bg-white/80 hover:bg-white text-gray-800 font-bold text-[0.95vw] rounded-full border border-gray-200 shadow-sm hover:scale-105 transition-all duration-300 flex items-center gap-[0.5vw] cursor-pointer"
+                className="px-4 py-2 md:px-[1.6vw] md:py-[0.7vw] bg-white/80 hover:bg-white text-gray-800 font-bold text-xs md:text-[0.95vw] rounded-full border border-gray-200 shadow-sm hover:scale-105 transition-all duration-300 flex items-center gap-1.5 md:gap-[0.5vw] cursor-pointer"
               >
-                <Icon icon="ph:heart-bold" className="w-[1vw] h-[1vw] text-[#FF2A75]" />
+                <Icon icon="ph:heart-bold" className="w-3.5 h-3.5 md:w-[1vw] md:h-[1vw] text-[#FF2A75]" />
                 <span>Save Place</span>
               </Link>
             </div>
           </div>
 
-          {/* 6. DESTINATION PREVIEWS CARDS BELOW BUTTONS (5 CARDS WITH SPRING BOUNCE PHYSICS EXACTLY LIKE SECTION 2) */}
-          <div className="flex flex-col items-start gap-[0.5vh] mt-[2vh] self-start w-full">
-            <div className="flex flex-row items-center gap-[1vw] w-full max-w-[48vw] overflow-visible py-[0.8vw] px-[0.2vw]">
+          {/* 6. DESTINATION PREVIEWS CARDS BELOW BUTTONS */}
+          <div className="flex flex-col items-start gap-2 md:gap-[0.5vh] mt-5 md:mt-[2vh] self-start w-full">
+            <div className="flex flex-row items-center gap-2.5 md:gap-[1vw] w-full md:max-w-[48vw] overflow-x-auto md:overflow-visible py-2 md:py-[0.8vw] px-1 md:px-[0.2vw]">
               {currentItems.map((img, idx) => {
                 const isActive = itemIndex === idx;
                 const isCardRevealed = revealedThumbs > idx;
@@ -996,7 +996,7 @@ export default function GallerySection() {
                       style={{
                         clipPath: "polygon(0% 0%, 22% 0%, 32% 14%, 68% 14%, 78% 0%, 100% 0%, 100% 100%, 0% 100%)",
                       }}
-                      className={`relative w-[7.8vw] h-[11.5vw] overflow-hidden transition-all duration-300 ${
+                      className={`relative w-20 h-28 md:w-[7.8vw] md:h-[11.5vw] overflow-hidden transition-all duration-300 ${
                         isActive
                           ? "scale-105 shadow-[0_0.6vw_1.5vw_rgba(255,42,117,0.35)]"
                           : "hover:scale-102"
@@ -1011,8 +1011,8 @@ export default function GallerySection() {
                       />
 
                       {/* Title Badge Overlay */}
-                      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-[0.5vw] text-center z-10">
-                        <span className="text-[0.68vw] font-extrabold text-white tracking-tight leading-none block truncate">
+                      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-1.5 md:p-[0.5vw] text-center z-10">
+                        <span className="text-[10px] md:text-[0.68vw] font-extrabold text-white tracking-tight leading-none block truncate">
                           {img.title}
                         </span>
                       </div>

@@ -98,7 +98,7 @@ export default function AboutPage() {
           {/* ========================================================================= */}
           {/* SECTION 1: HERO SECTION - 100VH WITH STAGGERED ELEMENT-BY-ELEMENT REVEAL  */}
           {/* ========================================================================= */}
-          <section className="relative w-full h-screen min-h-[750px] lg:h-[100vh] flex flex-col justify-center lg:justify-between overflow-hidden px-[3vw] lg:px-[4vw] pt-[2vh] pb-[4vh]">
+          <section className="relative w-full min-h-screen lg:h-[100vh] flex flex-col justify-center lg:justify-between overflow-hidden px-5 sm:px-6 lg:px-[4vw] pt-24 pb-10 lg:pt-[2vh] lg:pb-[4vh]">
 
             {/* Full-bleed Hero Background Image with Curves & Traveler */}
             <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
@@ -174,11 +174,11 @@ export default function AboutPage() {
                 transform: heroVisible ? "translate3d(0, 0, 0) rotate(-10deg)" : "translate3d(45px, -20px, 0) rotate(-10deg)",
                 transition: "opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.5s, transform 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.5s",
               }}
-              className="absolute top-[9vh] right-[6vw] lg:right-[7.5vw] z-20 pointer-events-none flex flex-col items-center select-none"
+              className="hidden md:flex absolute top-[9vh] right-[6vw] lg:right-[7.5vw] z-20 pointer-events-none flex-col items-center select-none"
             >
               {/* Sun / Spark lines top-right */}
               <div className="self-end mr-[-0.6vw] -mb-[0.3vw] text-white/95">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="w-[1.6vw] h-[1.6vw]">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="w-5 h-5 lg:w-[1.6vw] lg:h-[1.6vw]">
                   <path d="M12 5 L14 1" stroke="white" strokeWidth="2.5" strokeLinecap="round" />
                   <path d="M17 7 L21 5" stroke="white" strokeWidth="2.5" strokeLinecap="round" />
                   <path d="M19 13 L23 13" stroke="white" strokeWidth="2.5" strokeLinecap="round" />
@@ -207,7 +207,7 @@ export default function AboutPage() {
             </div>
 
             {/* Hero Main Content Area */}
-            <div className="w-full h-full max-w-[94vw] mx-auto flex flex-col justify-center z-10 pl-[1vw] lg:pl-[3vw] py-[2vh]">
+            <div className="w-full h-full max-w-[94vw] mx-auto flex flex-col justify-center z-10 pl-3 lg:pl-[1vw] lg:pl-[3vw] py-[2vh]">
 
               {/* Left Column Container */}
               <div className="w-full lg:w-[54%] flex flex-col items-start text-left relative">
@@ -254,7 +254,7 @@ export default function AboutPage() {
                     transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(-35px, 0, 0)",
                     transition: "opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.65s, transform 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.65s",
                   }}
-                  className="text-slate-600 text-sm sm:text-base lg:text-[0.95vw] leading-relaxed max-w-[33vw] mb-[2vh] font-medium"
+                  className="text-slate-600 text-sm sm:text-base lg:text-[0.95vw] leading-relaxed max-w-full lg:max-w-[33vw] mb-[2vh] font-medium"
                 >
                   We&apos;re not just a travel platform, we&apos;re your gateway to unforgettable experiences across the Middle East and beyond.
                 </p>
@@ -271,7 +271,7 @@ export default function AboutPage() {
                   <Link
                     href="/explore"
                     onClick={() => scrollToPageTop(true)}
-                    className="px-[2.2vw] py-[1.2vh] bg-[#FF2D75] hover:bg-[#E01E63] text-white font-bold text-sm lg:text-[0.95vw] rounded-full shadow-[0_8px_25px_rgba(255,45,117,0.35)] hover:shadow-[0_12px_30px_rgba(255,45,117,0.45)] transition-all duration-300 hover:scale-105 inline-flex items-center gap-[0.6vw] cursor-pointer group"
+                    className="px-6 py-3 lg:px-[2.2vw] lg:py-[1.2vh] bg-[#FF2D75] hover:bg-[#E01E63] text-white font-bold text-sm lg:text-[0.95vw] rounded-full shadow-[0_8px_25px_rgba(255,45,117,0.35)] hover:shadow-[0_12px_30px_rgba(255,45,117,0.45)] transition-all duration-300 hover:scale-105 inline-flex items-center gap-2 lg:gap-[0.6vw] cursor-pointer group"
                   >
                     <span>Start Your Journey</span>
                     <Icon icon="lucide:arrow-right" className="w-4 h-4 lg:w-[1.1vw] lg:h-[1.1vw] group-hover:translate-x-[0.3vw] transition-transform" />
@@ -285,60 +285,60 @@ export default function AboutPage() {
                     transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(0, 25px, 0)",
                     transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.95s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.95s",
                   }}
-                  className="flex items-center gap-[1.8vw] mb-[3vh] py-[0.5vh]"
+                  className="grid grid-cols-2 sm:flex sm:items-center gap-4 lg:gap-[1.8vw] mb-6 lg:mb-[3vh] py-1 lg:py-[0.5vh] w-full sm:w-auto"
                 >
                   {/* 1. Global Destinations */}
                   <div className="flex flex-col items-center text-center group cursor-default">
-                    <div className="w-[2.3vw] h-[2.3vw] min-w-[32px] min-h-[32px] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-[0.6vh] shadow-xs group-hover:scale-110 transition-transform">
-                      <Icon icon="lucide:globe" className="w-[1.15vw] h-[1.15vw] min-w-[16px] min-h-[16px]" />
+                    <div className="w-9 h-9 lg:w-[2.3vw] lg:h-[2.3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-1.5 lg:mb-[0.6vh] shadow-xs group-hover:scale-110 transition-transform">
+                      <Icon icon="lucide:globe" className="w-4 h-4 lg:w-[1.15vw] lg:h-[1.15vw]" />
                     </div>
-                    <span className="text-[0.72vw] font-bold text-slate-800 leading-tight whitespace-nowrap">
+                    <span className="text-xs lg:text-[0.72vw] font-bold text-slate-800 leading-tight whitespace-nowrap">
                       Global<br />Destinations
                     </span>
                   </div>
 
                   {/* Divider */}
-                  <div className="w-[1px] h-[2vw] bg-pink-100/90" />
+                  <div className="hidden sm:block w-[1px] h-[2vw] bg-pink-100/90" />
 
                   {/* 2. Safe & Reliable */}
                   <div className="flex flex-col items-center text-center group cursor-default">
-                    <div className="w-[2.3vw] h-[2.3vw] min-w-[32px] min-h-[32px] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-[0.6vh] shadow-xs group-hover:scale-110 transition-transform">
-                      <Icon icon="lucide:shield-check" className="w-[1.15vw] h-[1.15vw] min-w-[16px] min-h-[16px]" />
+                    <div className="w-9 h-9 lg:w-[2.3vw] lg:h-[2.3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-1.5 lg:mb-[0.6vh] shadow-xs group-hover:scale-110 transition-transform">
+                      <Icon icon="lucide:shield-check" className="w-4 h-4 lg:w-[1.15vw] lg:h-[1.15vw]" />
                     </div>
-                    <span className="text-[0.72vw] font-bold text-slate-800 leading-tight whitespace-nowrap">
+                    <span className="text-xs lg:text-[0.72vw] font-bold text-slate-800 leading-tight whitespace-nowrap">
                       Safe &amp;<br />Reliable
                     </span>
                   </div>
 
                   {/* Divider */}
-                  <div className="w-[1px] h-[2vw] bg-pink-100/90" />
+                  <div className="hidden sm:block w-[1px] h-[2vw] bg-pink-100/90" />
 
                   {/* 3. Memorable Experiences */}
                   <div className="flex flex-col items-center text-center group cursor-default">
-                    <div className="w-[2.3vw] h-[2.3vw] min-w-[32px] min-h-[32px] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-[0.6vh] shadow-xs group-hover:scale-110 transition-transform">
-                      <Icon icon="lucide:heart" className="w-[1.15vw] h-[1.15vw] min-w-[16px] min-h-[16px]" />
+                    <div className="w-9 h-9 lg:w-[2.3vw] lg:h-[2.3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-1.5 lg:mb-[0.6vh] shadow-xs group-hover:scale-110 transition-transform">
+                      <Icon icon="lucide:heart" className="w-4 h-4 lg:w-[1.15vw] lg:h-[1.15vw]" />
                     </div>
-                    <span className="text-[0.72vw] font-bold text-slate-800 leading-tight whitespace-nowrap">
+                    <span className="text-xs lg:text-[0.72vw] font-bold text-slate-800 leading-tight whitespace-nowrap">
                       Memorable<br />Experiences
                     </span>
                   </div>
 
                   {/* Divider */}
-                  <div className="w-[1px] h-[2vw] bg-pink-100/90" />
+                  <div className="hidden sm:block w-[1px] h-[2vw] bg-pink-100/90" />
 
                   {/* 4. Expert Guidance */}
                   <div className="flex flex-col items-center text-center group cursor-default">
-                    <div className="w-[2.3vw] h-[2.3vw] min-w-[32px] min-h-[32px] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-[0.6vh] shadow-xs group-hover:scale-110 transition-transform">
-                      <Icon icon="lucide:compass" className="w-[1.15vw] h-[1.15vw] min-w-[16px] min-h-[16px]" />
+                    <div className="w-9 h-9 lg:w-[2.3vw] lg:h-[2.3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-1.5 lg:mb-[0.6vh] shadow-xs group-hover:scale-110 transition-transform">
+                      <Icon icon="lucide:compass" className="w-4 h-4 lg:w-[1.15vw] lg:h-[1.15vw]" />
                     </div>
-                    <span className="text-[0.72vw] font-bold text-slate-800 leading-tight whitespace-nowrap">
+                    <span className="text-xs lg:text-[0.72vw] font-bold text-slate-800 leading-tight whitespace-nowrap">
                       Expert<br />Guidance
                     </span>
                   </div>
                 </div>
 
                 {/* 4 Destination Mini Cards (Dubai, Abu Dhabi, Doha, Riyadh) - One by One Fade In */}
-                <div className="grid grid-cols-4 gap-[0.9vw] w-full max-w-[42vw] relative z-20">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 lg:gap-[0.9vw] w-full lg:max-w-[42vw] relative z-20">
                   {/* Card 1: Dubai */}
                   <div
                     style={{
@@ -346,9 +346,9 @@ export default function AboutPage() {
                       transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(0, 35px, 0)",
                       transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.1s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.1s",
                     }}
-                    className="bg-white p-[0.4vw] rounded-[1vw] shadow-[0_10px_25px_rgba(0,0,0,0.08)] border border-pink-100/70 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                    className="bg-white p-2 lg:p-[0.4vw] rounded-xl lg:rounded-[1vw] shadow-[0_10px_25px_rgba(0,0,0,0.08)] border border-pink-100/70 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
                   >
-                    <div className="relative w-full h-[5.2vw] min-h-[62px] rounded-[0.7vw] overflow-hidden">
+                    <div className="relative w-full h-[5.2vw] min-h-[62px] rounded-lg lg:rounded-[0.7vw] overflow-hidden">
                       <Image
                         src="/Home/destinations/dubai_burj_khalifa.webp"
                         alt="Dubai"
@@ -356,11 +356,11 @@ export default function AboutPage() {
                         className="object-cover"
                       />
                     </div>
-                    <div className="p-[0.35vw] flex items-start gap-[0.3vw] mt-[0.2vh]">
-                      <Icon icon="lucide:map-pin" className="w-[0.9vw] h-[0.9vw] min-w-[12px] min-h-[12px] text-[#FF2D75] shrink-0 mt-[0.1vh]" />
+                    <div className="p-2 lg:p-[0.35vw] flex items-start gap-3 lg:gap-[0.3vw] mt-[0.2vh]">
+                      <Icon icon="lucide:map-pin" className="w-4 h-4 lg:w-[0.9vw] lg:h-[0.9vw] min-w-[12px] min-h-[12px] text-[#FF2D75] shrink-0 mt-[0.1vh]" />
                       <div className="flex flex-col leading-tight">
-                        <span className="text-[0.78vw] font-bold text-slate-900">Dubai</span>
-                        <span className="text-[0.62vw] text-slate-400 font-medium">UAE</span>
+                        <span className="text-xs lg:text-[0.78vw] font-bold text-slate-900">Dubai</span>
+                        <span className="text-xs lg:text-[0.62vw] text-slate-400 font-medium">UAE</span>
                       </div>
                     </div>
                   </div>
@@ -372,9 +372,9 @@ export default function AboutPage() {
                       transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(0, 35px, 0)",
                       transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.22s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.22s",
                     }}
-                    className="bg-white p-[0.4vw] rounded-[1vw] shadow-[0_10px_25px_rgba(0,0,0,0.08)] border border-pink-100/70 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                    className="bg-white p-2 lg:p-[0.4vw] rounded-xl lg:rounded-[1vw] shadow-[0_10px_25px_rgba(0,0,0,0.08)] border border-pink-100/70 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
                   >
-                    <div className="relative w-full h-[5.2vw] min-h-[62px] rounded-[0.7vw] overflow-hidden">
+                    <div className="relative w-full h-[5.2vw] min-h-[62px] rounded-lg lg:rounded-[0.7vw] overflow-hidden">
                       <Image
                         src="/aboutAs/polaroid_mosque.jpg"
                         alt="Abu Dhabi"
@@ -382,11 +382,11 @@ export default function AboutPage() {
                         className="object-cover"
                       />
                     </div>
-                    <div className="p-[0.35vw] flex items-start gap-[0.3vw] mt-[0.2vh]">
-                      <Icon icon="lucide:map-pin" className="w-[0.9vw] h-[0.9vw] min-w-[12px] min-h-[12px] text-[#FF2D75] shrink-0 mt-[0.1vh]" />
+                    <div className="p-2 lg:p-[0.35vw] flex items-start gap-3 lg:gap-[0.3vw] mt-[0.2vh]">
+                      <Icon icon="lucide:map-pin" className="w-4 h-4 lg:w-[0.9vw] lg:h-[0.9vw] min-w-[12px] min-h-[12px] text-[#FF2D75] shrink-0 mt-[0.1vh]" />
                       <div className="flex flex-col leading-tight">
-                        <span className="text-[0.78vw] font-bold text-slate-900">Abu Dhabi</span>
-                        <span className="text-[0.62vw] text-slate-400 font-medium">UAE</span>
+                        <span className="text-xs lg:text-[0.78vw] font-bold text-slate-900">Abu Dhabi</span>
+                        <span className="text-xs lg:text-[0.62vw] text-slate-400 font-medium">UAE</span>
                       </div>
                     </div>
                   </div>
@@ -398,9 +398,9 @@ export default function AboutPage() {
                       transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(0, 35px, 0)",
                       transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.34s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.34s",
                     }}
-                    className="bg-white p-[0.4vw] rounded-[1vw] shadow-[0_10px_25px_rgba(0,0,0,0.08)] border border-pink-100/70 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                    className="bg-white p-2 lg:p-[0.4vw] rounded-xl lg:rounded-[1vw] shadow-[0_10px_25px_rgba(0,0,0,0.08)] border border-pink-100/70 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
                   >
-                    <div className="relative w-full h-[5.2vw] min-h-[62px] rounded-[0.7vw] overflow-hidden">
+                    <div className="relative w-full h-[5.2vw] min-h-[62px] rounded-lg lg:rounded-[0.7vw] overflow-hidden">
                       <Image
                         src="https://images.unsplash.com/photo-1578895210405-907db486c111?auto=format&fit=crop&w=600&q=80"
                         alt="Doha"
@@ -409,11 +409,11 @@ export default function AboutPage() {
                         unoptimized
                       />
                     </div>
-                    <div className="p-[0.35vw] flex items-start gap-[0.3vw] mt-[0.2vh]">
-                      <Icon icon="lucide:map-pin" className="w-[0.9vw] h-[0.9vw] min-w-[12px] min-h-[12px] text-[#FF2D75] shrink-0 mt-[0.1vh]" />
+                    <div className="p-2 lg:p-[0.35vw] flex items-start gap-3 lg:gap-[0.3vw] mt-[0.2vh]">
+                      <Icon icon="lucide:map-pin" className="w-4 h-4 lg:w-[0.9vw] lg:h-[0.9vw] min-w-[12px] min-h-[12px] text-[#FF2D75] shrink-0 mt-[0.1vh]" />
                       <div className="flex flex-col leading-tight">
-                        <span className="text-[0.78vw] font-bold text-slate-900">Doha</span>
-                        <span className="text-[0.62vw] text-slate-400 font-medium">Qatar</span>
+                        <span className="text-xs lg:text-[0.78vw] font-bold text-slate-900">Doha</span>
+                        <span className="text-xs lg:text-[0.62vw] text-slate-400 font-medium">Qatar</span>
                       </div>
                     </div>
                   </div>
@@ -425,9 +425,9 @@ export default function AboutPage() {
                       transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(0, 35px, 0)",
                       transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.46s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.46s",
                     }}
-                    className="bg-white p-[0.4vw] rounded-[1vw] shadow-[0_10px_25px_rgba(0,0,0,0.08)] border border-pink-100/70 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                    className="bg-white p-2 lg:p-[0.4vw] rounded-xl lg:rounded-[1vw] shadow-[0_10px_25px_rgba(0,0,0,0.08)] border border-pink-100/70 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
                   >
-                    <div className="relative w-full h-[5.2vw] min-h-[62px] rounded-[0.7vw] overflow-hidden">
+                    <div className="relative w-full h-[5.2vw] min-h-[62px] rounded-lg lg:rounded-[0.7vw] overflow-hidden">
                       <Image
                         src="https://images.unsplash.com/photo-1586724237569-f3d0c1dee8c6?auto=format&fit=crop&w=600&q=80"
                         alt="Riyadh"
@@ -436,11 +436,11 @@ export default function AboutPage() {
                         unoptimized
                       />
                     </div>
-                    <div className="p-[0.35vw] flex items-start gap-[0.3vw] mt-[0.2vh]">
-                      <Icon icon="lucide:map-pin" className="w-[0.9vw] h-[0.9vw] min-w-[12px] min-h-[12px] text-[#FF2D75] shrink-0 mt-[0.1vh]" />
+                    <div className="p-2 lg:p-[0.35vw] flex items-start gap-3 lg:gap-[0.3vw] mt-[0.2vh]">
+                      <Icon icon="lucide:map-pin" className="w-4 h-4 lg:w-[0.9vw] lg:h-[0.9vw] min-w-[12px] min-h-[12px] text-[#FF2D75] shrink-0 mt-[0.1vh]" />
                       <div className="flex flex-col leading-tight">
-                        <span className="text-[0.78vw] font-bold text-slate-900">Riyadh</span>
-                        <span className="text-[0.62vw] text-slate-400 font-medium">Saudi Arabia</span>
+                        <span className="text-xs lg:text-[0.78vw] font-bold text-slate-900">Riyadh</span>
+                        <span className="text-xs lg:text-[0.62vw] text-slate-400 font-medium">Saudi Arabia</span>
                       </div>
                     </div>
                   </div>
@@ -456,8 +456,8 @@ export default function AboutPage() {
           {/* ========================================================================= */}
           {/* SECTION 2: OUR MISSION - FROM LEFT SIDE FADE IN & CARDS ONE BY ONE        */}
           {/* ========================================================================= */}
-          <section ref={sec2.ref} className="py-[6vh] px-[3vw] max-w-[95vw] mx-auto border-t border-pink-100/60 overflow-visible">
-            <div className="flex flex-col lg:flex-row items-center justify-between gap-[3vw] w-full">
+          <section ref={sec2.ref} className="py-[6vh] px-5 sm:px-6 lg:px-[3vw] max-w-[95vw] mx-auto border-t border-pink-100/60 overflow-visible">
+            <div className="flex flex-col lg:flex-row items-center justify-between gap-6 lg:gap-[3vw] w-full">
 
               {/* Left Column: Mission Intro with Airplane Stroke Graphic */}
               <div className="w-full lg:w-[28%] flex flex-col items-start text-left relative">
@@ -487,22 +487,22 @@ export default function AboutPage() {
                     transform: sec2.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-40px, 0, 0)",
                     transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s",
                   }}
-                  className="flex items-center gap-[0.5vw] text-[0.95vw] font-extrabold tracking-widest text-[#FF2D75] uppercase mb-[1.5vh]"
+                  className="flex items-center gap-2 lg:gap-[0.5vw] text-xs lg:text-[0.95vw] font-extrabold tracking-widest text-[#FF2D75] uppercase mb-3 lg:mb-[1.5vh]"
                 >
-                  <span className="w-[1.8vw] h-[0.1vw] bg-[#FF2D75]" />
+                  <span className="w-6 lg:w-[1.8vw] h-[2px] lg:h-[0.1vw] bg-[#FF2D75]" />
                   <span>OUR MISSION</span>
-                  <span className="w-[1.8vw] h-[0.1vw] bg-[#FF2D75]" />
+                  <span className="w-6 lg:w-[1.8vw] h-[2px] lg:h-[0.1vw] bg-[#FF2D75]" />
                 </div>
 
                 {/* Mission Headline Line 1 & Line 2 */}
-                <h2 className="flex flex-col items-start leading-[1.1] mb-[2vh]">
+                <h2 className="flex flex-col items-start leading-[1.1] mb-3 lg:mb-[2vh]">
                   <span
                     style={{
                       opacity: sec2.isVisible ? 1 : 0,
                       transform: sec2.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-40px, 0, 0)",
                       transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.22s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.22s",
                     }}
-                    className="font-script text-[3vw] font-bold text-slate-800 tracking-tight"
+                    className="font-script text-3xl sm:text-4xl lg:text-[3vw] font-bold text-slate-800 tracking-tight"
                   >
                     To Make Every Journey
                   </span>
@@ -512,7 +512,7 @@ export default function AboutPage() {
                       transform: sec2.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-40px, 0, 0)",
                       transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.34s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.34s",
                     }}
-                    className="font-script text-[3.8vw] font-extrabold text-[#FF2D75] tracking-tight"
+                    className="font-script text-4xl sm:text-5xl lg:text-[3.8vw] font-extrabold text-[#FF2D75] tracking-tight"
                   >
                     Meaningful
                   </span>
@@ -525,14 +525,14 @@ export default function AboutPage() {
                     transform: sec2.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-35px, 0, 0)",
                     transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.46s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.46s",
                   }}
-                  className="text-slate-600 text-[1.05vw] leading-relaxed"
+                  className="text-slate-600 text-sm sm:text-base lg:text-[1.05vw] leading-relaxed"
                 >
                   We believe travel has the power to connect people, create new perspectives and build a kinder world. Our mission is to make travel simple, inspiring and accessible — so you can explore, learn and grow.
                 </p>
               </div>
 
               {/* Center Column: 4 Feature Pillar Cards in Flexbox Row - One by One Fade In */}
-              <div className="w-full lg:w-[52%] flex flex-row flex-wrap sm:flex-nowrap items-stretch justify-between gap-[1.5vw]">
+              <div className="w-full lg:w-[52%] grid grid-cols-2 sm:flex sm:flex-row sm:flex-nowrap items-stretch justify-between gap-3 lg:gap-[1.5vw]">
 
                 {/* 1. Explore */}
                 <div
@@ -541,13 +541,13 @@ export default function AboutPage() {
                     transform: sec2.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 35px, 0) scale(0.94)",
                     transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.58s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.58s",
                   }}
-                  className="w-[48%] sm:w-[22.5%] h-[11.5vw] bg-white/80 backdrop-blur-sm rounded-[1.2vw] p-[0.8vw] text-center border border-pink-100/80 shadow-[0_4px_20px_rgba(255,45,117,0.04)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
+                  className="w-full sm:w-[22.5%] h-auto py-5 px-3 lg:py-0 lg:h-[11.5vw] bg-white/80 backdrop-blur-sm rounded-2xl lg:rounded-[1.2vw] lg:p-[0.8vw] text-center border border-pink-100/80 shadow-[0_4px_20px_rgba(255,45,117,0.04)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
                 >
-                  <div className="w-[3vw] h-[3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-[0.4vh]">
-                    <Icon icon="lucide:compass" className="w-[1.5vw] h-[1.5vw]" />
+                  <div className="w-10 h-10 lg:w-[3vw] lg:h-[3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-2 lg:mb-[0.4vh]">
+                    <Icon icon="lucide:compass" className="w-5 h-5 lg:w-[1.5vw] lg:h-[1.5vw]" />
                   </div>
-                  <h3 className="font-extrabold text-slate-900 font-brush text-[1.2vw] mb-[0.2vh]">Explore</h3>
-                  <p className="text-[0.75vw] text-slate-500 leading-tight">Discover hidden gems and iconic landmarks.</p>
+                  <h3 className="font-extrabold text-slate-900 font-brush text-sm lg:text-[1.2vw] mb-1 lg:mb-[0.2vh]">Explore</h3>
+                  <p className="text-xs lg:text-[0.75vw] text-slate-500 leading-tight">Discover hidden gems and iconic landmarks.</p>
                 </div>
 
                 {/* 2. Connect */}
@@ -557,13 +557,13 @@ export default function AboutPage() {
                     transform: sec2.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 35px, 0) scale(0.94)",
                     transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.70s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.70s",
                   }}
-                  className="w-[48%] sm:w-[22.5%] h-[11.5vw] bg-white/80 backdrop-blur-sm rounded-[1.2vw] p-[0.8vw] text-center border border-pink-100/80 shadow-[0_4px_20px_rgba(255,45,117,0.04)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
+                  className="w-full sm:w-[22.5%] h-auto py-5 px-3 lg:py-0 lg:h-[11.5vw] bg-white/80 backdrop-blur-sm rounded-2xl lg:rounded-[1.2vw] lg:p-[0.8vw] text-center border border-pink-100/80 shadow-[0_4px_20px_rgba(255,45,117,0.04)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
                 >
-                  <div className="w-[3vw] h-[3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-[0.4vh]">
-                    <Icon icon="lucide:users" className="w-[1.5vw] h-[1.5vw]" />
+                  <div className="w-10 h-10 lg:w-[3vw] lg:h-[3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-2 lg:mb-[0.4vh]">
+                    <Icon icon="lucide:users" className="w-5 h-5 lg:w-[1.5vw] lg:h-[1.5vw]" />
                   </div>
-                  <h3 className="font-bold text-slate-900 font-brush text-[1.2vw] mb-[0.2vh]">Connect</h3>
-                  <p className="text-[0.75vw] text-slate-500 leading-tight">Meet cultures, people and stories.</p>
+                  <h3 className="font-bold text-slate-900 font-brush text-sm lg:text-[1.2vw] mb-1 lg:mb-[0.2vh]">Connect</h3>
+                  <p className="text-xs lg:text-[0.75vw] text-slate-500 leading-tight">Meet cultures, people and stories.</p>
                 </div>
 
                 {/* 3. Travel Safe */}
@@ -573,13 +573,13 @@ export default function AboutPage() {
                     transform: sec2.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 35px, 0) scale(0.94)",
                     transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.82s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.82s",
                   }}
-                  className="w-[48%] sm:w-[22.5%] h-[11.5vw] bg-white/80 backdrop-blur-sm rounded-[1.2vw] p-[0.8vw] text-center border border-pink-100/80 shadow-[0_4px_20px_rgba(255,45,117,0.04)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
+                  className="w-full sm:w-[22.5%] h-auto py-5 px-3 lg:py-0 lg:h-[11.5vw] bg-white/80 backdrop-blur-sm rounded-2xl lg:rounded-[1.2vw] lg:p-[0.8vw] text-center border border-pink-100/80 shadow-[0_4px_20px_rgba(255,45,117,0.04)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
                 >
-                  <div className="w-[3vw] h-[3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-[0.4vh]">
-                    <Icon icon="lucide:shield-check" className="w-[1.5vw] h-[1.5vw]" />
+                  <div className="w-10 h-10 lg:w-[3vw] lg:h-[3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-2 lg:mb-[0.4vh]">
+                    <Icon icon="lucide:shield-check" className="w-5 h-5 lg:w-[1.5vw] lg:h-[1.5vw]" />
                   </div>
-                  <h3 className="font-bold text-slate-900 font-brush text-[1.2vw] mb-[0.2vh]">Travel Safe</h3>
-                  <p className="text-[0.75vw] text-slate-500 leading-tight">Your safety is our priority.</p>
+                  <h3 className="font-bold text-slate-900 font-brush text-sm lg:text-[1.2vw] mb-1 lg:mb-[0.2vh]">Travel Safe</h3>
+                  <p className="text-xs lg:text-[0.75vw] text-slate-500 leading-tight">Your safety is our priority.</p>
                 </div>
 
                 {/* 4. Sustainable */}
@@ -589,13 +589,13 @@ export default function AboutPage() {
                     transform: sec2.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 35px, 0) scale(0.94)",
                     transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.94s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.94s",
                   }}
-                  className="w-[48%] sm:w-[22.5%] h-[11.5vw] bg-white/80 backdrop-blur-sm rounded-[1.2vw] p-[0.8vw] text-center border border-pink-100/80 shadow-[0_4px_20px_rgba(255,45,117,0.04)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
+                  className="w-full sm:w-[22.5%] h-auto py-5 px-3 lg:py-0 lg:h-[11.5vw] bg-white/80 backdrop-blur-sm rounded-2xl lg:rounded-[1.2vw] lg:p-[0.8vw] text-center border border-pink-100/80 shadow-[0_4px_20px_rgba(255,45,117,0.04)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
                 >
-                  <div className="w-[3vw] h-[3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-[0.4vh]">
-                    <Icon icon="lucide:leaf" className="w-[1.5vw] h-[1.5vw]" />
+                  <div className="w-10 h-10 lg:w-[3vw] lg:h-[3vw] rounded-full bg-pink-50 border border-pink-100 flex items-center justify-center text-[#FF2D75] mb-2 lg:mb-[0.4vh]">
+                    <Icon icon="lucide:leaf" className="w-5 h-5 lg:w-[1.5vw] lg:h-[1.5vw]" />
                   </div>
-                  <h3 className="font-bold text-slate-900 font-brush text-[1.2vw] mb-[0.2vh]">Sustainable</h3>
-                  <p className="text-[0.75vw] text-slate-500 leading-tight">Preserve places for future generations.</p>
+                  <h3 className="font-bold text-slate-900 font-brush text-sm lg:text-[1.2vw] mb-1 lg:mb-[0.2vh]">Sustainable</h3>
+                  <p className="text-xs lg:text-[0.75vw] text-slate-500 leading-tight">Preserve places for future generations.</p>
                 </div>
 
               </div>
@@ -611,7 +611,7 @@ export default function AboutPage() {
               >
                 {/* Top-Left Sparkle Rays Accent */}
                 <div className="absolute -top-[1.5vh] -left-[0.5vw] z-20 pointer-events-none text-[#FF2D75]">
-                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" className="w-[1.5vw] h-[1.5vw]">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" className="w-5 h-5 lg:w-[1.5vw] lg:h-[1.5vw]">
                     <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" fill="#FF2D75" />
                   </svg>
                 </div>
@@ -626,7 +626,7 @@ export default function AboutPage() {
 
                 {/* Bottom-Right Sparkle Star Accent */}
                 <div className="absolute -bottom-[1vh] -right-[1vw] z-20 pointer-events-none text-[#FF2D75]">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="w-[1.4vw] h-[1.4vw]">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="w-5 h-5 lg:w-[1.4vw] lg:h-[1.4vw]">
                     <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z" fill="#FF2D75" />
                   </svg>
                 </div>
@@ -651,7 +651,7 @@ export default function AboutPage() {
           {/* SECTION 3: OUR STORY - CARDS ONE BY ONE & CONTENT FADE RIGHT TO LEFT      */}
           {/* ========================================================================= */}
           <section ref={sec3.ref} className="w-full border-t border-pink-100/60 overflow-hidden">
-            <div className="relative w-full h-[26vw] min-h-[42vh] flex items-center px-[5vw] overflow-hidden bg-gradient-to-b from-[#FEEEF2] to-[#FCDCE4]">
+            <div className="relative w-full h-auto py-10 lg:py-0 lg:h-[26vw] lg:min-h-[42vh] flex items-center px-6 sm:px-8 lg:px-[5vw] overflow-hidden bg-gradient-to-b from-[#FEEEF2] to-[#FCDCE4]">
 
               {/* Left Side: Soft Pink Background with Small Palm Trees (bottom-left), right edge masked to fade out */}
               <div
@@ -709,20 +709,20 @@ export default function AboutPage() {
                   transform: sec3.isVisible ? "translate3d(0, 0, 0)" : "translate3d(30px, -15px, 0)",
                   transition: "opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.35s, transform 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.35s",
                 }}
-                className="absolute top-[2.2vw] right-[22%] z-20 pointer-events-none flex items-start gap-[0.5vw]"
+                className="hidden lg:flex absolute top-[2.2vw] right-[22%] z-20 pointer-events-none items-start gap-3 lg:gap-[0.5vw]"
               >
-                <Icon icon="mdi:map-marker" className="w-[1.8vw] h-[1.8vw] text-[#FF2D75] mt-[0.3vw]" />
+                <Icon icon="mdi:map-marker" className="w-8 h-8 lg:w-[1.8vw] lg:h-[1.8vw] text-[#FF2D75] mt-[0.3vw]" />
                 <div className="flex flex-col items-start -rotate-[8deg]">
-                  <span className="font-script text-[1.7vw] font-bold text-[#FF2D75] leading-none">Real Places</span>
-                  <span className="font-script text-[1.7vw] font-bold text-[#FF2D75] leading-none ml-[1.2vw]">Real Stories</span>
+                  <span className="font-script text-lg sm:text-xl lg:text-[1.7vw] font-bold text-[#FF2D75] leading-none">Real Places</span>
+                  <span className="font-script text-lg sm:text-xl lg:text-[1.7vw] font-bold text-[#FF2D75] leading-none ml-[1.2vw]">Real Stories</span>
                 </div>
               </div>
 
               {/* Banner Content Container */}
-              <div className="relative z-10 w-full flex flex-col lg:flex-row items-center justify-start gap-[3vw]">
+              <div className="relative z-10 w-full flex flex-col lg:flex-row items-center justify-start gap-6 lg:gap-[3vw]">
 
                 {/* Left Column: 3 Polaroid Cards & Brush Splash - Fade in One by One */}
-                <div className="w-full lg:w-auto flex flex-row items-center justify-start relative">
+                <div className="w-full lg:w-auto flex flex-row items-center justify-center lg:justify-start relative">
 
                   {/* Left Stack of 2 Polaroids (Camel & 4x4) */}
                   <div className="flex flex-col gap-[0.6vh] relative z-20">
@@ -734,9 +734,9 @@ export default function AboutPage() {
                         transform: sec3.isVisible ? "translate3d(0, 0, 0) rotate(-7deg)" : "translate3d(-35px, 20px, 0) rotate(-7deg)",
                         transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.15s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.15s",
                       }}
-                      className="w-[11vw] bg-white p-[0.4vw] pb-[0.7vw] rounded-[0.5vw] shadow-[0_10px_25px_rgba(0,0,0,0.18)] border border-slate-100 hover:scale-[1.02] transition-transform"
+                      className="w-24 sm:w-28 lg:w-[11vw] bg-white p-2 lg:p-[0.4vw] pb-2 lg:pb-[0.7vw] rounded-lg lg:rounded-[0.5vw] shadow-[0_10px_25px_rgba(0,0,0,0.18)] border border-slate-100 hover:scale-[1.02] transition-transform"
                     >
-                      <div className="relative w-full h-[7.8vw] rounded-[0.3vw] overflow-hidden">
+                      <div className="relative w-full h-16 sm:h-20 lg:h-[7.8vw] rounded-lg lg:rounded-[0.3vw] overflow-hidden">
                         <Image
                           src="/aboutAs/polaroid_camel.webp"
                           alt="Desert Camel Safari"
@@ -753,9 +753,9 @@ export default function AboutPage() {
                         transform: sec3.isVisible ? "translate3d(0, 0, 0) rotate(-7deg)" : "translate3d(-35px, 20px, 0) rotate(-7deg)",
                         transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.30s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.30s",
                       }}
-                      className="w-[11vw] bg-white p-[0.4vw] pb-[0.7vw] rounded-[0.5vw] shadow-[0_10px_25px_rgba(0,0,0,0.18)] border border-slate-100 hover:scale-[1.02] transition-transform"
+                      className="w-24 sm:w-28 lg:w-[11vw] bg-white p-2 lg:p-[0.4vw] pb-2 lg:pb-[0.7vw] rounded-lg lg:rounded-[0.5vw] shadow-[0_10px_25px_rgba(0,0,0,0.18)] border border-slate-100 hover:scale-[1.02] transition-transform"
                     >
-                      <div className="relative w-full h-[7.8vw] rounded-[0.3vw] overflow-hidden">
+                      <div className="relative w-full h-16 sm:h-20 lg:h-[7.8vw] rounded-lg lg:rounded-[0.3vw] overflow-hidden">
                         <Image
                           src="/aboutAs/polaroid_car.webp"
                           alt="Desert Dune 4x4 Safari"
@@ -777,15 +777,15 @@ export default function AboutPage() {
                   >
                     {/* Pink Sparkle Dash Graphic on Top Left of Mosque Polaroid */}
                     <div className="absolute -top-[1.1vw] -left-[0.6vw] z-30 pointer-events-none text-[#FF2D75]">
-                      <svg viewBox="0 0 24 24" className="w-[1.4vw] h-[1.4vw]" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
+                      <svg viewBox="0 0 24 24" className="w-5 h-5 lg:w-[1.4vw] lg:h-[1.4vw]" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
                         <path d="M4 14 L8 11" />
                         <path d="M7 6 L10 10" />
                         <path d="M14 4 L13 9" />
                       </svg>
                     </div>
 
-                    <div className="w-[13.5vw] bg-white p-[0.45vw] pb-[0.9vw] rounded-[0.5vw] shadow-[0_12px_30px_rgba(0,0,0,0.2)] border border-slate-100">
-                      <div className="relative w-full h-[15.5vw] rounded-[0.3vw] overflow-hidden">
+                    <div className="w-28 sm:w-36 lg:w-[13.5vw] bg-white p-2 lg:p-[0.45vw] pb-3 lg:pb-[0.9vw] rounded-lg lg:rounded-[0.5vw] shadow-[0_12px_30px_rgba(0,0,0,0.2)] border border-slate-100">
+                      <div className="relative w-full h-32 sm:h-40 lg:h-[15.5vw] rounded-lg lg:rounded-[0.3vw] overflow-hidden">
                         <Image
                           src="/aboutAs/polaroid_mosque.jpg"
                           alt="Sheikh Zayed Grand Mosque"
@@ -803,7 +803,7 @@ export default function AboutPage() {
                       transform: sec3.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 25px, 0) scale(0.9)",
                       transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.60s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.60s",
                     }}
-                    className="relative z-20 w-[13vw] h-[13vw] -ml-[0.5vw] flex items-center justify-center"
+                    className="relative z-20 w-28 h-28 sm:w-36 sm:h-36 lg:w-[13vw] lg:h-[13vw] -ml-[0.5vw] flex items-center justify-center"
                   >
                     <Image
                       src="/aboutAs/pink_brush_splash.webp"
@@ -814,12 +814,12 @@ export default function AboutPage() {
                     />
 
                     {/* Spark marks top-left */}
-                    <svg viewBox="0 0 24 24" className="absolute top-[0.6vw] left-[1vw] w-[1.2vw] h-[1.2vw] text-[#FF2D75]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                    <svg viewBox="0 0 24 24" className="absolute top-[0.6vw] left-[1vw] w-4 h-4 lg:w-[1.2vw] lg:h-[1.2vw] text-[#FF2D75]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                       <path d="M4 10 L8 12" /><path d="M8 4 L10 9" /><path d="M15 3 L14 8" />
                     </svg>
 
                     {/* Script Text */}
-                    <div className="relative flex flex-col items-start -rotate-[10deg] font-brush text-[#FF2D75] text-[1.45vw] leading-[1.15]">
+                    <div className="relative flex flex-col items-start -rotate-[10deg] font-brush text-[#FF2D75] text-lg sm:text-xl lg:text-[1.45vw] leading-[1.15]">
                       <span>From</span>
                       <span className="ml-[1vw]">Dreams to</span>
                       <span className="ml-[1.6vw]">Destinations</span>
@@ -828,7 +828,7 @@ export default function AboutPage() {
                     <span className="absolute right-[0.4vw] top-[5.2vw] w-[0.5vw] h-[0.12vw] bg-[#FF2D75] rounded-full -rotate-[30deg]" />
                     <span className="absolute right-[1.6vw] bottom-[3.4vw] w-[0.4vw] h-[0.12vw] bg-[#FF2D75] rounded-full rotate-[40deg]" />
 
-                    <Icon icon="lucide:heart" className="absolute bottom-[1.6vw] left-1/2 translate-x-[0.6vw] w-[1.2vw] h-[1.2vw] text-[#FF2D75]" />
+                    <Icon icon="lucide:heart" className="absolute bottom-[1.6vw] left-1/2 translate-x-[0.6vw] w-4 h-4 lg:w-[1.2vw] lg:h-[1.2vw] text-[#FF2D75]" />
                   </div>
 
                 </div>
@@ -843,11 +843,11 @@ export default function AboutPage() {
                       transform: sec3.isVisible ? "translate3d(0, 0, 0)" : "translate3d(40px, 0, 0)",
                       transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.25s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.25s",
                     }}
-                    className="flex items-center justify-start gap-[0.5vw] text-[0.95vw] font-extrabold tracking-widest text-[#FF2D75] uppercase mb-[1vh]"
+                    className="flex items-center justify-start gap-3 lg:gap-[0.5vw] text-sm lg:text-[0.95vw] font-extrabold tracking-widest text-[#FF2D75] uppercase mb-[1vh]"
                   >
-                    <span className="w-[1.8vw] h-[0.1vw] bg-[#FF2D75]" />
+                    <span className="w-5 h-px lg:w-[1.8vw] lg:h-[0.1vw] bg-[#FF2D75]" />
                     <span>OUR STORY</span>
-                    <span className="w-[1.8vw] h-[0.1vw] bg-[#FF2D75]" />
+                    <span className="w-5 h-px lg:w-[1.8vw] lg:h-[0.1vw] bg-[#FF2D75]" />
                   </div>
 
                   {/* Title in Cursive Script Font */}
@@ -857,7 +857,7 @@ export default function AboutPage() {
                       transform: sec3.isVisible ? "translate3d(0, 0, 0)" : "translate3d(40px, 0, 0)",
                       transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.40s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.40s",
                     }}
-                    className="font-script text-[3.2vw] font-bold text-slate-900 tracking-tight leading-none mb-[1.5vh]"
+                    className="font-script text-2xl sm:text-3xl lg:text-[3.2vw] font-bold text-slate-900 tracking-tight leading-none mb-[1.5vh]"
                   >
                     How It All Began
                   </h2>
@@ -869,7 +869,7 @@ export default function AboutPage() {
                       transform: sec3.isVisible ? "translate3d(0, 0, 0)" : "translate3d(35px, 0, 0)",
                       transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.55s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.55s",
                     }}
-                    className="text-slate-600 text-[1.05vw] leading-relaxed mb-[2.5vh] max-w-[30vw]"
+                    className="text-slate-600 text-sm lg:text-[1.05vw] leading-relaxed mb-[2.5vh] max-w-lg lg:max-w-[30vw]"
                   >
                     The wow world started with a simple idea — to bring the world closer to curious travelers. What began as a passion for exploring new places soon grew into a trusted travel platform, helping thousands of people experience the magic of the Middle East and beyond.
                   </p>
@@ -885,10 +885,10 @@ export default function AboutPage() {
                     <Link
                       href="/explore"
                       onClick={() => scrollToPageTop(true)}
-                      className="px-[1.8vw] py-[0.6vw] rounded-full border-2 border-[#FF2D75] text-[#FF2D75] hover:bg-[#FF2D75] hover:text-white font-extrabold text-[0.9vw] transition-all duration-300 flex items-center gap-[0.5vw] shadow-sm cursor-pointer bg-white/60 backdrop-blur-xs"
+                      className="px-4 sm:px-5 lg:px-[1.8vw] py-2 lg:py-[0.6vw] rounded-full border-2 border-[#FF2D75] text-[#FF2D75] hover:bg-[#FF2D75] hover:text-white font-extrabold text-sm lg:text-[0.9vw] transition-all duration-300 flex items-center gap-3 lg:gap-[0.5vw] shadow-sm cursor-pointer bg-white/60 backdrop-blur-xs"
                     >
                       <span>Explore Now</span>
-                      <Icon icon="lucide:arrow-right" className="w-[1vw] h-[1vw]" />
+                      <Icon icon="lucide:arrow-right" className="w-4 h-4 lg:w-[1vw] lg:h-[1vw]" />
                     </Link>
                   </div>
                 </div>
@@ -902,8 +902,8 @@ export default function AboutPage() {
           {/* ========================================================================= */}
           {/* SECTION 4: WHY CHOOSE US - FROM LEFT FADE IN & CARDS ONE BY ONE           */}
           {/* ========================================================================= */}
-          <section ref={sec4.ref} className="py-[6vh] px-[3vw] max-w-[96vw] mx-auto border-t border-pink-100/60 overflow-hidden">
-            <div className="flex flex-col lg:flex-row items-center justify-between gap-[2vw] w-full">
+          <section ref={sec4.ref} className="py-[6vh] px-5 sm:px-6 lg:px-[3vw] max-w-[96vw] mx-auto border-t border-pink-100/60 overflow-hidden">
+            <div className="flex flex-col lg:flex-row items-center justify-between gap-4 sm:gap-5 lg:gap-[2vw] w-full">
 
               {/* Left Column: Intro Fades In from Left */}
               <div className="w-full lg:w-[24%] flex flex-col items-start text-left">
@@ -915,7 +915,7 @@ export default function AboutPage() {
                     transform: sec4.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-40px, 0, 0)",
                     transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s",
                   }}
-                  className="flex items-center gap-[0.5vw] text-[0.95vw] font-extrabold tracking-widest text-[#FF2D75] uppercase mb-[1vh]"
+                  className="flex items-center gap-3 lg:gap-[0.5vw] text-sm lg:text-[0.95vw] font-extrabold tracking-widest text-[#FF2D75] uppercase mb-[1vh]"
                 >
                   <span className="w-[1.8vw] h-[0.1vw] bg-[#FF2D75]" />
                   <span>WHY CHOOSE US</span>
@@ -931,10 +931,10 @@ export default function AboutPage() {
                   }}
                   className="flex flex-col items-start leading-[1.05] mb-[1.5vh]"
                 >
-                  <span className="font-script text-[3.2vw] font-bold text-slate-900 tracking-tight">
+                  <span className="font-script text-2xl sm:text-3xl lg:text-[3.2vw] font-bold text-slate-900 tracking-tight">
                     Your Trusted
                   </span>
-                  <span className="relative inline-block font-script text-[3.2vw] font-bold text-slate-900 tracking-tight">
+                  <span className="relative inline-block font-script text-2xl sm:text-3xl lg:text-[3.2vw] font-bold text-slate-900 tracking-tight">
                     Travel Partner
                     {/* Pink Brush Stroke Underline */}
                     <svg className="absolute -bottom-[0.4vw] -left-[0.2vw] w-[105%] h-[0.8vw]" viewBox="0 0 120 12" fill="none">
@@ -950,7 +950,7 @@ export default function AboutPage() {
                     transform: sec4.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-35px, 0, 0)",
                     transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.34s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.34s",
                   }}
-                  className="text-slate-600 text-[1.05vw] leading-relaxed mb-[2.5vh] max-w-[22vw]"
+                  className="text-slate-600 text-sm lg:text-[1.05vw] leading-relaxed mb-[2.5vh] max-w-md lg:max-w-[22vw]"
                 >
                   We bring together local expertise, handpicked experiences and a passion for travel to give you the best of the Middle East and beyond.
                 </p>
@@ -966,16 +966,16 @@ export default function AboutPage() {
                   <Link
                     href="/explore"
                     onClick={() => scrollToPageTop(true)}
-                    className="px-[1.8vw] py-[0.6vw] bg-[#FF2D75] hover:bg-[#E02667] text-white font-extrabold text-[0.9vw] rounded-full shadow-[0_4px_18px_rgba(255,45,117,0.35)] transition-all flex items-center gap-[0.5vw] cursor-pointer"
+                    className="px-4 sm:px-5 lg:px-[1.8vw] py-2 lg:py-[0.6vw] bg-[#FF2D75] hover:bg-[#E02667] text-white font-extrabold text-sm lg:text-[0.9vw] rounded-full shadow-[0_4px_18px_rgba(255,45,117,0.35)] transition-all flex items-center gap-3 lg:gap-[0.5vw] cursor-pointer"
                   >
                     <span>Explore Packages</span>
-                    <Icon icon="lucide:arrow-right" className="w-[1vw] h-[1vw]" />
+                    <Icon icon="lucide:arrow-right" className="w-4 h-4 lg:w-[1vw] lg:h-[1vw]" />
                   </Link>
                 </div>
               </div>
 
               {/* Center Column: 4 Clean Cards in Flexbox Row - One by One Fade In */}
-              <div className="w-full lg:w-[50%] flex flex-row flex-wrap sm:flex-nowrap items-stretch justify-between gap-[1vw]">
+              <div className="w-full lg:w-[50%] flex flex-row flex-wrap sm:flex-nowrap items-stretch justify-between gap-3 lg:gap-[1vw]">
 
                 {/* 1. Local Experts */}
                 <div
@@ -984,11 +984,11 @@ export default function AboutPage() {
                     transform: sec4.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 35px, 0) scale(0.94)",
                     transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.55s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.55s",
                   }}
-                  className="w-[48%] sm:w-[23.5%] h-[13.5vw] bg-white/75 backdrop-blur-md rounded-[1.5vw] p-[1vw] text-center border border-pink-100/70 shadow-[0_8px_25px_rgba(255,45,117,0.03)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
+                  className="w-[48%] sm:w-[23.5%] h-auto py-5 lg:py-0 lg:h-[13.5vw] bg-white/75 backdrop-blur-md rounded-xl lg:rounded-[1.5vw] p-3 lg:p-[1vw] text-center border border-pink-100/70 shadow-[0_8px_25px_rgba(255,45,117,0.03)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
                 >
-                  <Icon icon="lucide:user" className="w-[2.2vw] h-[2.2vw] text-[#FF2D75] mb-[1.2vh]" />
-                  <h3 className="font-semibold text-slate-800 font-brush text-[1.2vw] my-[0.8vh]">Local Experts</h3>
-                  <p className="text-[0.72vw] text-slate-500 leading-tight px-[0.2vw]">On-ground support &amp; authentic experiences.</p>
+                  <Icon icon="lucide:user" className="w-7 h-7 lg:w-[2.2vw] lg:h-[2.2vw] text-[#FF2D75] mb-[1.2vh]" />
+                  <h3 className="font-semibold text-slate-800 font-brush text-base lg:text-[1.2vw] my-[0.8vh]">Local Experts</h3>
+                  <p className="text-xs lg:text-[0.72vw] text-slate-500 leading-tight px-2 lg:px-[0.2vw]">On-ground support &amp; authentic experiences.</p>
                 </div>
 
                 {/* 2. Curated Experiences */}
@@ -998,11 +998,11 @@ export default function AboutPage() {
                     transform: sec4.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 35px, 0) scale(0.94)",
                     transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.68s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.68s",
                   }}
-                  className="w-[48%] sm:w-[23.5%] h-[13.5vw] bg-white/75 backdrop-blur-md rounded-[1.5vw] p-[1vw] text-center border border-pink-100/70 shadow-[0_8px_25px_rgba(255,45,117,0.03)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
+                  className="w-[48%] sm:w-[23.5%] h-auto py-5 lg:py-0 lg:h-[13.5vw] bg-white/75 backdrop-blur-md rounded-xl lg:rounded-[1.5vw] p-3 lg:p-[1vw] text-center border border-pink-100/70 shadow-[0_8px_25px_rgba(255,45,117,0.03)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
                 >
-                  <Icon icon="lucide:star" className="w-[2.2vw] h-[2.2vw] text-[#FF2D75] mb-[1.2vh]" />
-                  <h3 className="font-semibold text-slate-800 font-brush text-[1.2vw] my-[0.8vh]">Curated Experiences</h3>
-                  <p className="text-[0.72vw] text-slate-500 leading-tight px-[0.2vw]">Handpicked itineraries for every kind of traveler.</p>
+                  <Icon icon="lucide:star" className="w-7 h-7 lg:w-[2.2vw] lg:h-[2.2vw] text-[#FF2D75] mb-[1.2vh]" />
+                  <h3 className="font-semibold text-slate-800 font-brush text-base lg:text-[1.2vw] my-[0.8vh]">Curated Experiences</h3>
+                  <p className="text-xs lg:text-[0.72vw] text-slate-500 leading-tight px-2 lg:px-[0.2vw]">Handpicked itineraries for every kind of traveler.</p>
                 </div>
 
                 {/* 3. 24/7 Support */}
@@ -1012,11 +1012,11 @@ export default function AboutPage() {
                     transform: sec4.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 35px, 0) scale(0.94)",
                     transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.81s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.81s",
                   }}
-                  className="w-[48%] sm:w-[23.5%] h-[13.5vw] bg-white/75 backdrop-blur-md rounded-[1.5vw] p-[1vw] text-center border border-pink-100/70 shadow-[0_8px_25px_rgba(255,45,117,0.03)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
+                  className="w-[48%] sm:w-[23.5%] h-auto py-5 lg:py-0 lg:h-[13.5vw] bg-white/75 backdrop-blur-md rounded-xl lg:rounded-[1.5vw] p-3 lg:p-[1vw] text-center border border-pink-100/70 shadow-[0_8px_25px_rgba(255,45,117,0.03)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
                 >
-                  <Icon icon="lucide:headset" className="w-[2.2vw] h-[2.2vw] text-[#FF2D75] mb-[1.2vh]" />
-                  <h3 className="font-semibold text-slate-800 font-brush text-[1.2vw] my-[0.8vh]">24/7 Support</h3>
-                  <p className="text-[0.72vw] text-slate-500 leading-tight px-[0.2vw]">We&apos;re with you, wherever you go.</p>
+                  <Icon icon="lucide:headset" className="w-7 h-7 lg:w-[2.2vw] lg:h-[2.2vw] text-[#FF2D75] mb-[1.2vh]" />
+                  <h3 className="font-semibold text-slate-800 font-brush text-base lg:text-[1.2vw] my-[0.8vh]">24/7 Support</h3>
+                  <p className="text-xs lg:text-[0.72vw] text-slate-500 leading-tight px-2 lg:px-[0.2vw]">We&apos;re with you, wherever you go.</p>
                 </div>
 
                 {/* 4. Best Value */}
@@ -1026,11 +1026,11 @@ export default function AboutPage() {
                     transform: sec4.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(0, 35px, 0) scale(0.94)",
                     transition: "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.94s, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.94s",
                   }}
-                  className="w-[48%] sm:w-[23.5%] h-[13.5vw] bg-white/75 backdrop-blur-md rounded-[1.5vw] p-[1vw] text-center border border-pink-100/70 shadow-[0_8px_25px_rgba(255,45,117,0.03)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
+                  className="w-[48%] sm:w-[23.5%] h-auto py-5 lg:py-0 lg:h-[13.5vw] bg-white/75 backdrop-blur-md rounded-xl lg:rounded-[1.5vw] p-3 lg:p-[1vw] text-center border border-pink-100/70 shadow-[0_8px_25px_rgba(255,45,117,0.03)] hover:shadow-lg transition-all flex flex-col items-center justify-center"
                 >
-                  <Icon icon="lucide:gem" className="w-[2.2vw] h-[2.2vw] text-[#FF2D75] mb-[1.2vh]" />
-                  <h3 className="font-semibold text-slate-800 font-brush text-[1.2vw] my-[0.8vh]">Best Value</h3>
-                  <p className="text-[0.72vw] text-slate-500 leading-tight px-[0.2vw]">Amazing experiences at the right price.</p>
+                  <Icon icon="lucide:gem" className="w-7 h-7 lg:w-[2.2vw] lg:h-[2.2vw] text-[#FF2D75] mb-[1.2vh]" />
+                  <h3 className="font-semibold text-slate-800 font-brush text-base lg:text-[1.2vw] my-[0.8vh]">Best Value</h3>
+                  <p className="text-xs lg:text-[0.72vw] text-slate-500 leading-tight px-2 lg:px-[0.2vw]">Amazing experiences at the right price.</p>
                 </div>
 
               </div>
@@ -1042,10 +1042,10 @@ export default function AboutPage() {
                   transform: sec4.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(40px, 0, 0) scale(0.92)",
                   transition: "opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.75s, transform 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.75s",
                 }}
-                className="w-full lg:w-[25%] relative flex flex-col items-end justify-between min-h-[16vw] overflow-visible"
+                className="w-full lg:w-[25%] relative flex flex-col items-center lg:items-end justify-between min-h-[180px] lg:min-h-[16vw] overflow-visible"
               >
                 {/* World Map Container with areplanestroke Image on top */}
-                <div className="relative w-full h-[12vw] flex items-center justify-center">
+                <div className="relative w-full h-36 lg:h-[12vw] flex items-center justify-center">
                   <Image
                     src="/aboutAs/pink_world_map.webp"
                     alt="World Map Silhouette"
@@ -1058,17 +1058,17 @@ export default function AboutPage() {
                       alt="Airplane Flight Trail"
                       width={280}
                       height={120}
-                      className="w-[18vw] h-auto object-contain drop-shadow-xs"
+                      className="w-44 lg:w-[18vw] h-auto object-contain drop-shadow-xs"
                     />
                   </div>
                 </div>
 
                 {/* Hand-Drawn Pink Script Annotation below World Map */}
-                <div className="relative z-10 flex items-center gap-[0.4vw] pr-[1vw] -mt-[0.5vh]">
-                  <span className="font-brush text-[#FF2D75] text-[1.3vw] tracking-wide select-none transform -rotate-6">
+                <div className="relative z-10 flex items-center gap-3 lg:gap-[0.4vw] pr-3 lg:pr-[1vw] -mt-[0.5vh]">
+                  <span className="font-brush text-[#FF2D75] text-base lg:text-[1.3vw] tracking-wide select-none transform -rotate-6">
                     Your Next Adventure Awaits
                   </span>
-                  <svg viewBox="0 0 24 24" className="w-[1.2vw] h-[1.2vw] text-[#FF2D75] -mt-[0.2vw]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                  <svg viewBox="0 0 24 24" className="w-4 h-4 lg:w-[1.2vw] lg:h-[1.2vw] text-[#FF2D75] -mt-[0.2vw]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                     <path d="M4 14 L8 11" /><path d="M7 6 L10 10" /><path d="M14 4 L13 9" />
                   </svg>
                 </div>
@@ -1082,7 +1082,7 @@ export default function AboutPage() {
           {/* ========================================================================= */}
           {/* SECTION 5: BANNER - SLIDES IN FROM RIGHT, INSIDE TEXT FADES ONE BY ONE    */}
           {/* ========================================================================= */}
-          <section ref={sec5.ref} className="py-[3vh] px-[2vw] lg:px-[3vw] max-w-[96vw] mx-auto mb-[5vh] overflow-hidden">
+          <section ref={sec5.ref} className="py-[3vh] px-4 sm:px-5 lg:px-[2vw] lg:px-[3vw] max-w-[96vw] mx-auto mb-[5vh] overflow-hidden">
             {/* Main Banner Container - Slides in smoothly from Right Side */}
             <div
               style={{
@@ -1091,7 +1091,7 @@ export default function AboutPage() {
                 filter: sec5.isVisible ? "blur(0px)" : "blur(8px)",
                 transition: "transform 1.05s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.85s ease-out, filter 0.75s ease-out",
               }}
-              className="relative w-full h-[18vw] min-h-[230px] rounded-[1.8vw] overflow-hidden shadow-[0_15px_35px_rgba(255,45,117,0.08)] border border-pink-100/80 flex flex-col md:flex-row items-center justify-between px-[3vw] py-[2vh]"
+              className="relative w-full h-auto py-6 lg:py-0 lg:h-[18vw] lg:min-h-[230px] rounded-2xl lg:rounded-[1.8vw] overflow-hidden shadow-[0_15px_35px_rgba(255,45,117,0.08)] border border-pink-100/80 flex flex-col md:flex-row items-center justify-between gap-5 lg:gap-0 px-5 sm:px-6 lg:px-[3vw] lg:py-[2vh]"
             >
 
               {/* Full-bleed Impact Banner Background Image */}
@@ -1113,7 +1113,7 @@ export default function AboutPage() {
                   transform: sec5.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-35px, 0, 0)",
                   transition: "opacity 0.7s ease-out 0.28s, transform 0.7s ease-out 0.28s",
                 }}
-                className="relative z-10 flex items-center gap-[0.9vw] px-[1.6vw] py-[1.2vh] shrink-0 min-w-[19vw] min-h-[6.5vw]"
+                className="relative z-10 flex items-center gap-3 lg:gap-[0.9vw] px-4 sm:px-5 lg:px-[1.6vw] py-[1.2vh] shrink-0 min-w-[19vw] min-h-[6.5vw]"
               >
                 {/* Authentic White Watercolor Brush Stroke Overlay */}
                 <div className="absolute inset-0 w-full h-full transform scale-110 pointer-events-none">
@@ -1126,8 +1126,8 @@ export default function AboutPage() {
                 </div>
 
                 {/* Pin Icon */}
-                <div className="relative z-10 w-[2.4vw] h-[2.4vw] min-w-[32px] min-h-[32px] flex items-center justify-center shrink-0">
-                  <Icon icon="mdi:map-marker" className="w-[2.2vw] h-[2.2vw] min-w-[28px] min-h-[28px] text-[#FF2D75] drop-shadow-xs" />
+                <div className="relative z-10 w-9 h-9 lg:w-[2.4vw] lg:h-[2.4vw] min-w-[32px] min-h-[32px] flex items-center justify-center shrink-0">
+                  <Icon icon="mdi:map-marker" className="w-8 h-8 lg:w-[2.2vw] lg:h-[2.2vw] min-w-[28px] min-h-[28px] text-[#FF2D75] drop-shadow-xs" />
                 </div>
 
                 {/* Text */}
@@ -1135,17 +1135,17 @@ export default function AboutPage() {
                   <h3 className="font-script text-2xl sm:text-3xl lg:text-[1.95vw] font-bold text-slate-800 leading-none">
                     Our Impact
                   </h3>
-                  <p className="text-[0.72vw] text-slate-600 font-medium whitespace-nowrap mt-[0.3vh]">
+                  <p className="text-xs lg:text-[0.72vw] text-slate-600 font-medium whitespace-nowrap mt-[0.3vh]">
                     Numbers that tell our journey
                   </p>
                 </div>
               </div>
 
               {/* 2. Center: Four Stats Counters with Soft White-to-Pink Watercolor Blush Backdrop - Fade In One by One */}
-              <div className="relative z-10 flex items-center gap-[1.8vw] lg:gap-[2.2vw] shrink-0 px-[1.8vw] py-[1.2vh]">
+              <div className="relative z-10 flex flex-wrap lg:flex-nowrap justify-center items-center gap-4 sm:gap-5 lg:gap-[2.2vw] shrink-0 px-4 sm:px-5 lg:px-[1.8vw] py-[1.2vh]">
                 {/* Soft White-to-Pink Horizontal Watercolor Blush Background */}
                 <div
-                  className="absolute inset-0 w-full h-full rounded-[2vw] pointer-events-none opacity-95 filter blur-[6px]"
+                  className="absolute inset-0 w-full h-full rounded-2xl lg:rounded-[2vw] pointer-events-none opacity-95 filter blur-[6px]"
                   style={{
                     background: "linear-gradient(to right, rgba(255,255,255,0.98) 0%, rgba(255,255,255,0.95) 55%, rgba(255,242,247,0.85) 80%, rgba(255,255,255,0) 100%)"
                   }}
@@ -1163,13 +1163,13 @@ export default function AboutPage() {
                   <span className="text-2xl sm:text-3xl lg:text-[2.2vw] font-black text-[#FF2D75] leading-none mb-[0.3vh]">
                     50+
                   </span>
-                  <span className="text-[0.75vw] font-semibold text-slate-600 whitespace-nowrap">
+                  <span className="text-xs lg:text-[0.75vw] font-semibold text-slate-600 whitespace-nowrap">
                     Destinations
                   </span>
                 </div>
 
                 {/* Vertical Divider */}
-                <div className="relative z-10 w-[1px] h-[2.8vw] bg-pink-200/90" />
+                <div className="relative z-10 w-[1px] h-7 lg:h-[2.8vw] bg-pink-200/90" />
 
                 {/* Stat 2: 10K+ */}
                 <div
@@ -1183,13 +1183,13 @@ export default function AboutPage() {
                   <span className="text-2xl sm:text-3xl lg:text-[2.2vw] font-black text-[#FF2D75] leading-none mb-[0.3vh]">
                     10K+
                   </span>
-                  <span className="text-[0.75vw] font-semibold text-slate-600 whitespace-nowrap">
+                  <span className="text-xs lg:text-[0.75vw] font-semibold text-slate-600 whitespace-nowrap">
                     Happy Travelers
                   </span>
                 </div>
 
                 {/* Vertical Divider */}
-                <div className="relative z-10 w-[1px] h-[2.8vw] bg-pink-200/90" />
+                <div className="relative z-10 w-[1px] h-7 lg:h-[2.8vw] bg-pink-200/90" />
 
                 {/* Stat 3: 98% */}
                 <div
@@ -1203,13 +1203,13 @@ export default function AboutPage() {
                   <span className="text-2xl sm:text-3xl lg:text-[2.2vw] font-black text-[#FF2D75] leading-none mb-[0.3vh]">
                     98%
                   </span>
-                  <span className="text-[0.75vw] font-semibold text-slate-600 whitespace-nowrap">
+                  <span className="text-xs lg:text-[0.75vw] font-semibold text-slate-600 whitespace-nowrap">
                     Satisfaction Rate
                   </span>
                 </div>
 
                 {/* Vertical Divider */}
-                <div className="relative z-10 w-[1px] h-[2.8vw] bg-pink-200/90" />
+                <div className="relative z-10 w-[1px] h-7 lg:h-[2.8vw] bg-pink-200/90" />
 
                 {/* Stat 4: 5★ */}
                 <div
@@ -1223,7 +1223,7 @@ export default function AboutPage() {
                   <span className="text-2xl sm:text-3xl lg:text-[2.2vw] font-black text-[#FF2D75] leading-none mb-[0.3vh]">
                     5★
                   </span>
-                  <span className="text-[0.75vw] font-semibold text-slate-600 whitespace-nowrap">
+                  <span className="text-xs lg:text-[0.75vw] font-semibold text-slate-600 whitespace-nowrap">
                     Online Reviews
                   </span>
                 </div>
@@ -1238,7 +1238,7 @@ export default function AboutPage() {
                   transform: sec5.isVisible ? "translate3d(0, 0, 0) scale(1)" : "translate3d(40px, 0, 0) scale(0.9)",
                   transition: "opacity 0.75s ease-out 1.0s, transform 0.75s ease-out 1.0s",
                 }}
-                className="relative z-10 flex flex-col items-center justify-center p-[1.5vw] mr-[vw] mb-[4vw] shrink-0 min-w-[20vw] min-h-[14vw] cursor-pointer group hover:scale-105 transition-transform"
+                className="relative z-10 flex flex-col items-center justify-center p-4 sm:p-5 lg:p-[1.5vw] lg:mr-[vw] mb-2 lg:mb-[4vw] shrink-0 min-w-[180px] min-h-[90px] lg:min-w-[20vw] lg:min-h-[14vw] cursor-pointer group hover:scale-105 transition-transform"
               >
                 {/* Dark Blush Watercolor Brush Splash Overlay */}
                 <div className="absolute inset-0 w-full h-full transform scale-125 -rotate-2 pointer-events-none opacity-95">

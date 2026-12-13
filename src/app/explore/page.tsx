@@ -340,7 +340,7 @@ export default function ExplorePage() {
         {/* ========================================================================= */}
         {/* SECTION 1: 95VH FULL-WIDTH PANORAMIC HERO SECTION WITH ELEMENT REVEAL     */}
         {/* ========================================================================= */}
-        <section className="relative w-full h-[95vh] min-h-[660px] max-h-[95vh] flex flex-col justify-between overflow-hidden px-[4vw] lg:px-[5vw] pt-[3vh] pb-[3.5vh] mb-[7vh] shadow-sm">
+        <section className="relative w-full py-10 lg:py-0 lg:h-[95vh] lg:min-h-[660px] lg:max-h-[95vh] flex flex-col justify-between overflow-hidden px-4 sm:px-6 lg:px-[5vw] lg:pt-[3vh] lg:pb-[3.5vh] mb-8 lg:mb-[7vh] shadow-sm">
 
           {/* Hero Background Image */}
           <div className="absolute inset-0 z-0 pointer-events-none">
@@ -382,7 +382,7 @@ export default function ExplorePage() {
               transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(50px, 0, 0)",
               transition: "opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.2s, transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.2s",
             }}
-            className="absolute top-[3vh] -right-[1.5vw] w-[49vw] h-[82vh] z-0 pointer-events-none flex items-center justify-end"
+            className="hidden lg:flex absolute top-[3vh] -right-[1.5vw] w-[49vw] h-[82vh] z-0 pointer-events-none items-center justify-end"
           >
             <div className="relative w-full h-full">
               <Image
@@ -421,11 +421,11 @@ export default function ExplorePage() {
               transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(35px, 25px, 0)",
               transition: "opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.5s, transform 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.5s",
             }}
-            className="absolute bottom-[14.5vh] right-[8.5vw] z-20 flex items-center gap-[0.6vw] pointer-events-none select-none"
+            className="absolute bottom-[14.5vh] right-[8.5vw] z-20 flex items-center gap-3 lg:gap-[0.6vw] pointer-events-none select-none"
           >
             {/* Right Polaroid - Maldives */}
-            <div className="w-[9vw] min-w-[110px] bg-white p-[0.45vw] pb-[1.3vw] rounded-[0.75vw] shadow-2xl transform -rotate-12 -ml-[0.8vw] border border-slate-100">
-              <div className="relative h-[7.6vw] min-h-[90px] rounded-[0.5vw] overflow-hidden">
+            <div className="w-[9vw] min-w-[110px] bg-white p-2 lg:p-[0.45vw] pb-3 lg:pb-[1.3vw] rounded-lg lg:rounded-[0.75vw] shadow-2xl transform -rotate-12 -ml-[0.8vw] border border-slate-100">
+              <div className="relative h-[7.6vw] min-h-[90px] rounded-lg lg:rounded-[0.5vw] overflow-hidden">
                 <Image
                   src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80"
                   alt="Tropical Paradise"
@@ -437,8 +437,8 @@ export default function ExplorePage() {
             </div>
 
             {/* Left Polaroid - Dubai Burj Khalifa Skyline */}
-            <div className="w-[9vw] min-w-[110px] bg-white p-[0.45vw] pb-[1.3vw] rounded-[0.75vw] shadow-2xl transform rotate-3 border border-slate-100">
-              <div className="relative h-[7.6vw] min-h-[90px] rounded-[0.5vw] overflow-hidden">
+            <div className="w-[9vw] min-w-[110px] bg-white p-2 lg:p-[0.45vw] pb-3 lg:pb-[1.3vw] rounded-lg lg:rounded-[0.75vw] shadow-2xl transform rotate-3 border border-slate-100">
+              <div className="relative h-[7.6vw] min-h-[90px] rounded-lg lg:rounded-[0.5vw] overflow-hidden">
                 <Image
                   src="/Home/destinations/dubai_burj_khalifa.webp"
                   alt="Dubai Skyline"
@@ -451,10 +451,10 @@ export default function ExplorePage() {
           </div>
 
           {/* MAIN HERO CONTENT (LEFT COLUMN) - Line by Line Reveal */}
-          <div className="relative z-10 pl-[7%] flex flex-col justify-center h-full max-w-[68vw] -mt-[5vh]">
+          <div className="relative z-10 px-2 lg:px-0 lg:pl-[7%] flex flex-col justify-center h-full max-w-full lg:max-w-[68vw] lg:-mt-[5vh]">
 
             {/* Main Header with Cursive Script & Underline */}
-            <h1 className="text-[5vw] font-semibold text-slate-800 tracking-tight leading-[1.05] mb-[3vh]">
+            <h1 className="text-4xl sm:text-5xl lg:text-[5vw] font-semibold text-slate-800 tracking-tight leading-[1.08] lg:leading-[1.05] mb-4 lg:mb-[3vh]">
               {/* Line 1: Explore the World */}
               <span
                 style={{
@@ -476,7 +476,7 @@ export default function ExplorePage() {
                 }}
                 className="relative inline-block mt-[0.4vh]"
               >
-                <span className="font-script text-[6.4vw] font-bold text-[#FF2D75] inline-block transform -rotate-1">
+                <span className="font-script text-5xl sm:text-6xl lg:text-[6.4vw] font-bold text-[#FF2D75] inline-block transform -rotate-1">
                   Your Way
                 </span>
                 <svg viewBox="0 0 200 16" className="w-[102%] h-[0.75vw] min-h-[8px] absolute -bottom-[0.5vh] left-0 text-[#FF2D75]" fill="none">
@@ -492,7 +492,7 @@ export default function ExplorePage() {
                 transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(-35px, 0, 0)",
                 transition: "opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.65s, transform 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.65s",
               }}
-              className="text-slate-600 text-base sm:text-lg lg:text-[1.12vw] leading-relaxed max-w-[37vw] mt-[1.8vh] mb-[4vh]"
+              className="text-slate-600 text-sm sm:text-base lg:text-[1.12vw] leading-relaxed max-w-md lg:max-w-[37vw] mt-2 lg:mt-[1.8vh] mb-5 lg:mb-[4vh]"
             >
               Handpicked destinations, unforgettable experiences.
               <br />
@@ -507,15 +507,15 @@ export default function ExplorePage() {
                 transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(-30px, 0, 0)",
                 transition: "opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.8s, transform 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.8s",
               }}
-              className="relative w-full max-w-[28vw] min-w-[320px] z-40 mb-[1vh]"
+              className="relative w-full max-w-full sm:max-w-md lg:max-w-[28vw] lg:min-w-[320px] z-40 mb-4 lg:mb-[1vh]"
             >
               {/* Search Pill Input Bar */}
               <div
-                className={`w-full min-h-[52px] lg:min-h-[3.6vw] bg-white/95 backdrop-blur-md rounded-full p-[0.35vw] pl-[1.3vw] pr-[0.35vw] shadow-[0_0.8vw_2.5vw_rgba(255,45,117,0.12)] border border-pink-100 flex items-center justify-between gap-[0.5vw] transition-all ${
+                className={`w-full min-h-[52px] lg:min-h-[3.6vw] bg-white/95 backdrop-blur-md rounded-full p-2 lg:p-[0.35vw] pl-3 lg:pl-[1.3vw] pr-2 lg:pr-[0.35vw] shadow-[0_0.8vw_2.5vw_rgba(255,45,117,0.12)] border border-pink-100 flex items-center justify-between gap-3 lg:gap-[0.5vw] transition-all ${
                   isSearchActive ? "ring-2 ring-[#FF2D75]/35 border-[#FF2D75] shadow-[0_0.8vw_3vw_rgba(255,45,117,0.22)]" : ""
                 }`}
               >
-                <div className="flex items-center gap-[0.6vw] flex-1">
+                <div className="flex items-center gap-3 lg:gap-[0.6vw] flex-1">
                   <Icon icon="lucide:map-pin" className="w-4 h-4 lg:w-[1.25vw] lg:h-[1.25vw] text-[#FF2D75] shrink-0" />
                   <input
                     type="text"
@@ -544,7 +544,7 @@ export default function ExplorePage() {
                 <button
                   type="button"
                   onClick={handleSearchSubmit}
-                  className="px-5 lg:px-[1.8vw] py-2.5 lg:py-[1.05vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] hover:from-[#e62066] text-white font-bold text-xs lg:text-[0.88vw] rounded-full shadow-md hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-[0.3vw] cursor-pointer shrink-0"
+                  className="px-5 lg:px-[1.8vw] py-2.5 lg:py-[1.05vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] hover:from-[#e62066] text-white font-bold text-xs lg:text-[0.88vw] rounded-full shadow-md hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-3 lg:gap-[0.3vw] cursor-pointer shrink-0"
                 >
                   <Icon icon="lucide:search" className="w-3.5 h-3.5 lg:w-[0.95vw] lg:h-[0.95vw]" />
                   <span>Search</span>
@@ -662,50 +662,50 @@ export default function ExplorePage() {
                 transform: heroVisible ? "translate3d(0, 0, 0)" : "translate3d(0, 25px, 0)",
                 transition: "opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.95s, transform 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.95s",
               }}
-              className="flex items-center justify-between w-full max-w-[37vw] pt-[5vh] pb-[0.5vh]"
+              className="grid grid-cols-2 sm:flex sm:items-center justify-between gap-4 sm:gap-0 w-full lg:max-w-[37vw] pt-6 lg:pt-[5vh] pb-2 lg:pb-[0.5vh]"
             >
               {/* Highlight 1: Global Destinations */}
-              <div className="flex items-center gap-[0.55vw]">
+              <div className="flex items-center gap-2 lg:gap-[0.55vw]">
                 <div className="w-8 h-8 lg:w-[2.4vw] lg:h-[2.4vw] rounded-full bg-white shadow-xs border border-pink-100 flex items-center justify-center text-[#FF2D75] shrink-0">
                   <Icon icon="ph:globe-hemisphere-east-fill" className="w-3.5 h-3.5 lg:w-[1.3vw] lg:h-[1.3vw]" />
                 </div>
-                <span className="text-[11px] lg:text-[0.8vw] font-bold text-slate-800 leading-tight">
+                <span className="text-xs lg:text-[0.8vw] font-bold text-slate-800 leading-tight">
                   Global<br />Destinations
                 </span>
               </div>
 
-              <div className="w-[1px] h-[2.2vh] bg-pink-200/60" />
+              <div className="hidden sm:block w-[1px] h-[2.2vh] bg-pink-200/60" />
 
               {/* Highlight 2: Safe & Reliable */}
-              <div className="flex items-center gap-[0.55vw]">
+              <div className="flex items-center gap-2 lg:gap-[0.55vw]">
                 <div className="w-8 h-8 lg:w-[2.4vw] lg:h-[2.4vw] rounded-full bg-white shadow-xs border border-pink-100 flex items-center justify-center text-[#FF2D75] shrink-0">
                   <Icon icon="ph:shield-check-fill" className="w-3.5 h-3.5 lg:w-[1.3vw] lg:h-[1.3vw]" />
                 </div>
-                <span className="text-[11px] lg:text-[0.8vw] font-bold text-slate-800 leading-tight">
+                <span className="text-xs lg:text-[0.8vw] font-bold text-slate-800 leading-tight">
                   Safe &<br />Reliable
                 </span>
               </div>
 
-              <div className="w-[1px] h-[2.2vh] bg-pink-200/60" />
+              <div className="hidden sm:block w-[1px] h-[2.2vh] bg-pink-200/60" />
 
               {/* Highlight 3: Memorable Experiences */}
-              <div className="flex items-center gap-[0.55vw]">
+              <div className="flex items-center gap-2 lg:gap-[0.55vw]">
                 <div className="w-8 h-8 lg:w-[2.4vw] lg:h-[2.4vw] rounded-full bg-white shadow-xs border border-pink-100 flex items-center justify-center text-[#FF2D75] shrink-0">
                   <Icon icon="ph:heart-fill" className="w-3.5 h-3.5 lg:w-[1.3vw] lg:h-[1.3vw]" />
                 </div>
-                <span className="text-[11px] lg:text-[0.8vw] font-bold text-slate-800 leading-tight">
+                <span className="text-xs lg:text-[0.8vw] font-bold text-slate-800 leading-tight">
                   Memorable<br />Experiences
                 </span>
               </div>
 
-              <div className="w-[1px] h-[2.2vh] bg-pink-200/60" />
+              <div className="hidden sm:block w-[1px] h-[2.2vh] bg-pink-200/60" />
 
               {/* Highlight 4: Expert Guidance */}
-              <div className="flex items-center gap-[0.55vw]">
+              <div className="flex items-center gap-2 lg:gap-[0.55vw]">
                 <div className="w-8 h-8 lg:w-[2.4vw] lg:h-[2.4vw] rounded-full bg-white shadow-xs border border-pink-100 flex items-center justify-center text-[#FF2D75] shrink-0">
                   <Icon icon="ph:compass-fill" className="w-3.5 h-3.5 lg:w-[1.3vw] lg:h-[1.3vw]" />
                 </div>
-                <span className="text-[11px] lg:text-[0.8vw] font-bold text-slate-800 leading-tight">
+                <span className="text-xs lg:text-[0.8vw] font-bold text-slate-800 leading-tight">
                   Expert<br />Guidance
                 </span>
               </div>
@@ -730,11 +730,11 @@ export default function ExplorePage() {
                 transform: secGuides.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-40px, 0, 0)",
                 transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s",
               }}
-              className="flex flex-col sm:flex-row sm:items-center justify-between gap-[0.8vw] mb-[3.5vh]"
+              className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 lg:gap-[0.8vw] mb-[3.5vh]"
             >
-              <div className="flex items-center gap-[0.8vw]">
+              <div className="flex items-center gap-3 lg:gap-[0.8vw]">
                 <div>
-                  <div className="flex items-center gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
+                  <div className="flex items-center gap-3 lg:gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
                     <span>EXPLORE DUBAI GUIDES</span>
                   </div>
                   <h2 className="text-2xl sm:text-3xl lg:text-[1.8vw] font-extrabold text-slate-900 leading-tight">
@@ -746,7 +746,7 @@ export default function ExplorePage() {
             </div>
 
             {/* 3 Featured Category Cards Grid: Fade in One by One */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-[1.8vw]">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 lg:gap-[1.8vw]">
               
               {/* Category 1: 99 Things to Do in Dubai */}
               <div
@@ -770,11 +770,11 @@ export default function ExplorePage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
 
-                    <div className="absolute top-[1vw] right-[1vw] bg-black/60 backdrop-blur-md px-[0.8vw] py-[0.4vh] rounded-full text-white font-bold text-[10px] lg:text-[0.68vw]">
+                    <div className="absolute top-[1vw] right-[1vw] bg-black/60 backdrop-blur-md px-2 lg:px-[0.8vw] py-[0.4vh] rounded-full text-white font-bold text-[10px] lg:text-[0.68vw]">
                       Ultimate Guide
                     </div>
 
-                    <div className="absolute bottom-[0.8vw] right-[1vw] flex items-center gap-[0.2vw] bg-yellow-400 text-slate-750 font-bold text-[10px] lg:text-[0.7vw] px-[0.6vw] py-[0.3vh] rounded-full shadow-sm">
+                    <div className="absolute bottom-[0.8vw] right-[1vw] flex items-center gap-3 lg:gap-[0.2vw] bg-yellow-400 text-slate-750 font-bold text-[10px] lg:text-[0.7vw] px-2 lg:px-[0.6vw] py-[0.3vh] rounded-full shadow-sm">
                       <Icon icon="lucide:star" className="w-3 h-3 fill-slate-950 text-slate-950" />
                       <span>4.9 (18k+ reviews)</span>
                     </div>
@@ -790,7 +790,7 @@ export default function ExplorePage() {
                         The comprehensive master bucket list: Desert safaris, Burj Khalifa sky views, spice souks, luxury beach clubs & hidden local eateries.
                       </p>
 
-                      <div className="flex flex-wrap gap-[0.4vw] mb-[2vh]">
+                      <div className="flex flex-wrap gap-3 lg:gap-[0.4vw] mb-[2vh]">
                         <span className="px-3.5 py-1 bg-pink-100/90 text-[#FF2D75] text-[11px] lg:text-[0.72vw] font-bold rounded-full border border-pink-200 shadow-2xs">
                           Desert Safari & Dunes
                         </span>
@@ -807,7 +807,7 @@ export default function ExplorePage() {
                       <span className="text-xs lg:text-[0.78vw] font-bold text-slate-500">
                         99 Iconic Highlights
                       </span>
-                      <span className="px-4 lg:px-[1.1vw] py-2 lg:py-[0.7vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-xs lg:text-[0.8vw] font-bold rounded-full shadow-md group-hover:scale-105 transition-all flex items-center gap-[0.3vw]">
+                      <span className="px-4 lg:px-[1.1vw] py-2 lg:py-[0.7vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-xs lg:text-[0.8vw] font-bold rounded-full shadow-md group-hover:scale-105 transition-all flex items-center gap-3 lg:gap-[0.3vw]">
                         <span>Open Guide</span>
                         <Icon icon="lucide:arrow-right" className="w-3.5 h-3.5 lg:w-[0.9vw] lg:h-[0.9vw]" />
                       </span>
@@ -838,11 +838,11 @@ export default function ExplorePage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
 
-                    <div className="absolute top-[1vw] right-[1vw] bg-black/60 backdrop-blur-md px-[0.8vw] py-[0.4vh] rounded-full text-white font-bold text-[10px] lg:text-[0.68vw]">
+                    <div className="absolute top-[1vw] right-[1vw] bg-black/60 backdrop-blur-md px-2 lg:px-[0.8vw] py-[0.4vh] rounded-full text-white font-bold text-[10px] lg:text-[0.68vw]">
                       VIP & Thrills
                     </div>
 
-                    <div className="absolute bottom-[0.8vw] right-[1vw] flex items-center gap-[0.2vw] bg-yellow-400 text-slate-750 font-bold text-[10px] lg:text-[0.7vw] px-[0.6vw] py-[0.3vh] rounded-full shadow-sm">
+                    <div className="absolute bottom-[0.8vw] right-[1vw] flex items-center gap-3 lg:gap-[0.2vw] bg-yellow-400 text-slate-750 font-bold text-[10px] lg:text-[0.7vw] px-2 lg:px-[0.6vw] py-[0.3vh] rounded-full shadow-sm">
                       <Icon icon="lucide:star" className="w-3 h-3 fill-slate-950 text-slate-950" />
                       <span>4.9 (12k+ reviews)</span>
                     </div>
@@ -858,7 +858,7 @@ export default function ExplorePage() {
                         Extraordinary bucket-list marvels: Skydiving over the Palm, 360° Aura Skypool, 60m Deep Dive city & Michelin sky dining.
                       </p>
 
-                      <div className="flex flex-wrap gap-[0.4vw] mb-[2vh]">
+                      <div className="flex flex-wrap gap-3 lg:gap-[0.4vw] mb-[2vh]">
                         <span className="px-3.5 py-1 bg-pink-100/90 text-[#FF2D75] text-[11px] lg:text-[0.72vw] font-bold rounded-full border border-pink-200 shadow-2xs">
                           Skydiving & Flyboard
                         </span>
@@ -875,7 +875,7 @@ export default function ExplorePage() {
                       <span className="text-xs lg:text-[0.78vw] font-bold text-slate-500">
                         Unmissable bucket list
                       </span>
-                      <span className="px-4 lg:px-[1.1vw] py-2 lg:py-[0.7vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-xs lg:text-[0.8vw] font-bold rounded-full shadow-md group-hover:scale-105 transition-all flex items-center gap-[0.3vw]">
+                      <span className="px-4 lg:px-[1.1vw] py-2 lg:py-[0.7vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-xs lg:text-[0.8vw] font-bold rounded-full shadow-md group-hover:scale-105 transition-all flex items-center gap-3 lg:gap-[0.3vw]">
                         <span>Open Guide</span>
                         <Icon icon="lucide:arrow-right" className="w-3.5 h-3.5 lg:w-[0.9vw] lg:h-[0.9vw]" />
                       </span>
@@ -906,11 +906,11 @@ export default function ExplorePage() {
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
 
-                    <div className="absolute top-[1vw] right-[1vw] bg-black/60 backdrop-blur-md px-[0.8vw] py-[0.4vh] rounded-full text-white font-bold text-[10px] lg:text-[0.68vw]">
+                    <div className="absolute top-[1vw] right-[1vw] bg-black/60 backdrop-blur-md px-2 lg:px-[0.8vw] py-[0.4vh] rounded-full text-white font-bold text-[10px] lg:text-[0.68vw]">
                       Essential Picks
                     </div>
 
-                    <div className="absolute bottom-[0.8vw] right-[1vw] flex items-center gap-[0.2vw] bg-yellow-400 text-slate-750 font-bold text-[10px] lg:text-[0.7vw] px-[0.6vw] py-[0.3vh] rounded-full shadow-sm">
+                    <div className="absolute bottom-[0.8vw] right-[1vw] flex items-center gap-3 lg:gap-[0.2vw] bg-yellow-400 text-slate-750 font-bold text-[10px] lg:text-[0.7vw] px-2 lg:px-[0.6vw] py-[0.3vh] rounded-full shadow-sm">
                       <Icon icon="lucide:star" className="w-3 h-3 fill-slate-950 text-slate-950" />
                       <span>4.8 (9.5k+ reviews)</span>
                     </div>
@@ -926,7 +926,7 @@ export default function ExplorePage() {
                         The quintessential 50 must-dos for first-timers & returnees: Miracle Garden, Dubai Mall aquarium, Frame Skydeck & Fountain show.
                       </p>
 
-                      <div className="flex flex-wrap gap-[0.4vw] mb-[2vh]">
+                      <div className="flex flex-wrap gap-3 lg:gap-[0.4vw] mb-[2vh]">
                         <span className="px-3.5 py-1 bg-pink-100/90 text-[#FF2D75] text-[11px] lg:text-[0.72vw] font-bold rounded-full border border-pink-200 shadow-2xs">
                           Miracle Garden
                         </span>
@@ -943,7 +943,7 @@ export default function ExplorePage() {
                       <span className="text-xs lg:text-[0.78vw] font-bold text-slate-500">
                         Top 50 Curated Essentials
                       </span>
-                      <span className="px-4 lg:px-[1.1vw] py-2 lg:py-[0.7vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-xs lg:text-[0.8vw] font-bold rounded-full shadow-md group-hover:scale-105 transition-all flex items-center gap-[0.3vw]">
+                      <span className="px-4 lg:px-[1.1vw] py-2 lg:py-[0.7vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-xs lg:text-[0.8vw] font-bold rounded-full shadow-md group-hover:scale-105 transition-all flex items-center gap-3 lg:gap-[0.3vw]">
                         <span>Open Guide</span>
                         <Icon icon="lucide:arrow-right" className="w-3.5 h-3.5 lg:w-[0.9vw] lg:h-[0.9vw]" />
                       </span>
@@ -970,9 +970,9 @@ export default function ExplorePage() {
               }}
               className="flex items-center justify-between mb-[3vh]"
             >
-              <div className="flex items-center gap-[0.8vw]">
+              <div className="flex items-center gap-3 lg:gap-[0.8vw]">
                 <div>
-                  <div className="flex items-center gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
+                  <div className="flex items-center gap-3 lg:gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
                     <span>POPULAR PACKAGES</span>
                   </div>
                   <h2 className="text-2xl sm:text-3xl lg:text-[1.8vw] font-extrabold text-slate-900 leading-tight">
@@ -985,7 +985,7 @@ export default function ExplorePage() {
               <Link
                 href="/explore/dubai-luxury"
                 onClick={() => scrollToPageTop(true)}
-                className="hidden sm:flex items-center gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold text-[#FF2D75] hover:underline"
+                className="hidden sm:flex items-center gap-3 lg:gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold text-[#FF2D75] hover:underline"
               >
                 <span>View All Packages</span>
                 <Icon icon="lucide:arrow-right" className="w-4 h-4 lg:w-[1vw] lg:h-[1vw]" />
@@ -993,7 +993,7 @@ export default function ExplorePage() {
             </div>
 
             {/* 4 Package Cards Grid: Fade in One by One */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[1.5vw]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-[1.5vw]">
               {popularPackages.map((pkg, idx) => (
                 <div
                   key={pkg.id}
@@ -1016,7 +1016,7 @@ export default function ExplorePage() {
                         unoptimized
                       />
                       {pkg.tag && (
-                        <div className="absolute top-[0.8vw] left-[0.8vw] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-[10px] lg:text-[0.68vw] font-bold px-[0.8vw] py-[0.4vh] rounded-full shadow-md">
+                        <div className="absolute top-[0.8vw] left-[0.8vw] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-[10px] lg:text-[0.68vw] font-bold px-2 lg:px-[0.8vw] py-[0.4vh] rounded-full shadow-md">
                           {pkg.tag}
                         </div>
                       )}
@@ -1034,17 +1034,17 @@ export default function ExplorePage() {
                       <div>
                         <h3 className="font-extrabold text-slate-900 text-sm lg:text-[0.95vw] mb-[0.4vh] group-hover:text-[#FF2D75] transition-colors leading-snug">{pkg.title}</h3>
                         
-                        <div className="flex items-center gap-[0.3vw] text-[11px] lg:text-[0.75vw] text-slate-500 mb-[1vh]">
+                        <div className="flex items-center gap-3 lg:gap-[0.3vw] text-[11px] lg:text-[0.75vw] text-slate-500 mb-[1vh]">
                           <Icon icon="lucide:map-pin" className="w-3.5 h-3.5 lg:w-[0.9vw] lg:h-[0.9vw] text-[#FF2D75]" />
                           <span>{pkg.location}</span>
                         </div>
 
                         <div className="flex items-center justify-between text-[11px] lg:text-[0.75vw] text-slate-500 mb-[1.5vh] pt-[0.8vh] border-t border-slate-100">
-                          <div className="flex items-center gap-[0.3vw]">
+                          <div className="flex items-center gap-3 lg:gap-[0.3vw]">
                             <Icon icon="lucide:calendar" className="w-3.5 h-3.5 lg:w-[0.9vw] lg:h-[0.9vw] text-slate-400" />
                             <span>{pkg.duration}</span>
                           </div>
-                          <div className="flex items-center gap-[0.3vw] text-slate-700 font-bold">
+                          <div className="flex items-center gap-3 lg:gap-[0.3vw] text-slate-700 font-bold">
                             <Icon icon="lucide:star" className="w-3.5 h-3.5 lg:w-[0.9vw] lg:h-[0.9vw] fill-amber-400 text-amber-400" />
                             <span>{pkg.rating} ({pkg.reviews})</span>
                           </div>
@@ -1057,7 +1057,7 @@ export default function ExplorePage() {
                           <span className="text-sm lg:text-[0.95vw] font-extrabold text-[#FF2D75]">{pkg.price}</span>
                         </div>
 
-                        <span className="px-4 lg:px-[1vw] py-2 lg:py-[0.6vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-xs lg:text-[0.75vw] font-bold rounded-full shadow-md group-hover:scale-105 transition-all flex items-center gap-[0.3vw]">
+                        <span className="px-4 lg:px-[1vw] py-2 lg:py-[0.6vh] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-xs lg:text-[0.75vw] font-bold rounded-full shadow-md group-hover:scale-105 transition-all flex items-center gap-3 lg:gap-[0.3vw]">
                           <span>View Package</span>
                           <Icon icon="lucide:arrow-right" className="w-3 h-3 lg:w-[0.8vw] lg:h-[0.8vw]" />
                         </span>
@@ -1084,14 +1084,14 @@ export default function ExplorePage() {
                 transform: secStyles.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-40px, 0, 0)",
                 transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s",
               }}
-              className="flex flex-col sm:flex-row sm:items-center justify-between gap-[0.8vw] mb-[3vh]"
+              className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 lg:gap-[0.8vw] mb-[3vh]"
             >
-              <div className="flex items-center gap-[0.8vw]">
+              <div className="flex items-center gap-3 lg:gap-[0.8vw]">
                 <div className="w-8 h-8 lg:w-[2.2vw] lg:h-[2.2vw] min-w-[28px] min-h-[28px] rounded-full bg-[#FF2D75] text-white font-extrabold text-sm lg:text-[0.9vw] flex items-center justify-center shadow-md">
                   4
                 </div>
                 <div>
-                  <div className="flex items-center gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
+                  <div className="flex items-center gap-3 lg:gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
                     <span>EXPLORE BY TRAVEL STYLE</span>
                   </div>
                   <h2 className="text-2xl sm:text-3xl lg:text-[1.8vw] font-extrabold text-slate-900 leading-tight">
@@ -1107,7 +1107,7 @@ export default function ExplorePage() {
             </div>
 
             {/* 8 Filter Pill Cards Grid: Fade in One by One */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-[0.8vw]">
+            <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 lg:gap-[0.8vw]">
               {travelStyles.map((style, idx) => (
                 <div
                   key={idx}
@@ -1133,7 +1133,7 @@ export default function ExplorePage() {
                       />
                     </div>
                     
-                    <div className="flex items-center gap-[0.2vw] text-[#FF2D75] mb-[0.2vh]">
+                    <div className="flex items-center gap-3 lg:gap-[0.2vw] text-[#FF2D75] mb-[0.2vh]">
                       <Icon icon={style.icon} className="w-3.5 h-3.5 lg:w-[0.9vw] lg:h-[0.9vw]" />
                     </div>
 
@@ -1162,12 +1162,12 @@ export default function ExplorePage() {
               }}
               className="flex items-center justify-between mb-[3vh]"
             >
-              <div className="flex items-center gap-[0.8vw]">
+              <div className="flex items-center gap-3 lg:gap-[0.8vw]">
                 <div className="w-8 h-8 lg:w-[2.2vw] lg:h-[2.2vw] min-w-[28px] min-h-[28px] rounded-full bg-[#FF2D75] text-white font-extrabold text-sm lg:text-[0.9vw] flex items-center justify-center shadow-md">
                   5
                 </div>
                 <div>
-                  <div className="flex items-center gap-[0.4vw] text-xs lg:text-[0.75vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
+                  <div className="flex items-center gap-3 lg:gap-[0.4vw] text-xs lg:text-[0.75vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
                     <span>TRENDING DESTINATIONS & PACKAGES</span>
                   </div>
                   <h2 className="text-2xl sm:text-3xl lg:text-[1.8vw] font-extrabold text-slate-900 leading-tight">
@@ -1179,7 +1179,7 @@ export default function ExplorePage() {
               <Link
                 href="/explore/99-things-to-do-in-dubai"
                 onClick={() => scrollToPageTop(true)}
-                className="hidden sm:flex items-center gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold text-[#FF2D75] hover:underline"
+                className="hidden sm:flex items-center gap-3 lg:gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold text-[#FF2D75] hover:underline"
               >
                 <span>View All Trending</span>
                 <Icon icon="lucide:arrow-right" className="w-4 h-4 lg:w-[1vw] lg:h-[1vw]" />
@@ -1187,7 +1187,7 @@ export default function ExplorePage() {
             </div>
 
             {/* 4 Wide Landscape Cards Grid: Fade in One by One */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[1.5vw]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-[1.5vw]">
               {trendingNow.map((item, index) => {
                 const pkgId = popularPackages[index % popularPackages.length].id;
                 return (
@@ -1211,7 +1211,7 @@ export default function ExplorePage() {
                           className="object-cover group-hover:scale-105 transition-transform duration-500"
                           unoptimized
                         />
-                        <div className="absolute top-[0.8vw] right-[0.8vw] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-[10px] lg:text-[0.68vw] font-bold px-[0.8vw] py-[0.3vh] rounded-full shadow-md">
+                        <div className="absolute top-[0.8vw] right-[0.8vw] bg-gradient-to-r from-[#FF2D75] to-[#FF5E97] text-white text-[10px] lg:text-[0.68vw] font-bold px-2 lg:px-[0.8vw] py-[0.3vh] rounded-full shadow-md">
                           {item.tag}
                         </div>
                       </div>
@@ -1224,7 +1224,7 @@ export default function ExplorePage() {
 
                         <div className="flex items-center justify-between pt-[0.8vh] border-t border-slate-100 text-[11px] lg:text-[0.75vw]">
                           <span className="text-slate-500">{item.duration} • <strong className="text-slate-900 font-bold">From {item.price}</strong></span>
-                          <span className="flex items-center gap-[0.2vw] font-bold text-amber-500">
+                          <span className="flex items-center gap-3 lg:gap-[0.2vw] font-bold text-amber-500">
                             <Icon icon="lucide:star" className="w-3 h-3 lg:w-[0.8vw] lg:h-[0.8vw] fill-amber-400" /> {item.rating}
                           </span>
                         </div>
@@ -1250,14 +1250,14 @@ export default function ExplorePage() {
                 transform: secDeals.isVisible ? "translate3d(0, 0, 0)" : "translate3d(-40px, 0, 0)",
                 transition: "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s",
               }}
-              className="flex flex-col sm:flex-row sm:items-center justify-between gap-[0.8vw] mb-[3vh]"
+              className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 lg:gap-[0.8vw] mb-[3vh]"
             >
-              <div className="flex items-center gap-[0.8vw]">
+              <div className="flex items-center gap-3 lg:gap-[0.8vw]">
                 <div className="w-8 h-8 lg:w-[2.2vw] lg:h-[2.2vw] min-w-[28px] min-h-[28px] rounded-full bg-[#FF2D75] text-white font-extrabold text-sm lg:text-[0.9vw] flex items-center justify-center shadow-md">
                   6
                 </div>
                 <div>
-                  <div className="flex items-center gap-[0.4vw] text-xs lg:text-[0.75vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
+                  <div className="flex items-center gap-3 lg:gap-[0.4vw] text-xs lg:text-[0.75vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
                     <span>SPECIAL DEALS & SEASONAL PACKAGES</span>
                   </div>
                   <h2 className="text-2xl sm:text-3xl lg:text-[1.8vw] font-extrabold text-slate-900 leading-tight">
@@ -1272,7 +1272,7 @@ export default function ExplorePage() {
             </div>
 
             {/* 5 Deal Cards Grid: Fade in One by One */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-[1vw]">
+            <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-3 lg:gap-[1vw]">
               {specialDeals.map((deal, i) => {
                 const pkgId = popularPackages[i % popularPackages.length].id;
                 return (
@@ -1341,7 +1341,7 @@ export default function ExplorePage() {
               }}
               className="relative rounded-3xl lg:rounded-[2.2vw] overflow-hidden bg-gradient-to-r from-[#FFE8F0] via-[#FFF0F5] to-[#FFE8F0] p-8 sm:p-10 lg:p-[2.5vw] border border-pink-200/60 shadow-xl"
             >
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-[2vw] items-center">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 lg:gap-[2vw] items-center">
                 
                 {/* Left Title & Intro - Fades in from Left */}
                 <div
@@ -1352,8 +1352,8 @@ export default function ExplorePage() {
                   }}
                   className="lg:col-span-4 flex flex-col items-start text-left"
                 >
-                  <div className="flex items-center gap-[0.8vw] mb-[0.8vh]">
-                    <div className="flex items-center gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
+                  <div className="flex items-center gap-3 lg:gap-[0.8vw] mb-[0.8vh]">
+                    <div className="flex items-center gap-3 lg:gap-[0.4vw] text-xs lg:text-[0.8vw] font-bold tracking-[0.15em] text-[#FF2D75] uppercase">
                       <span>BUILD YOUR PERFECT TRIP</span>
                     </div>
                   </div>
@@ -1374,7 +1374,7 @@ export default function ExplorePage() {
                     transform: secBanner.isVisible ? "translate3d(0, 0, 0)" : "translate3d(30px, 0, 0)",
                     transition: "opacity 0.75s ease-out 0.4s, transform 0.75s ease-out 0.4s",
                   }}
-                  className="lg:col-span-8 bg-white/90 backdrop-blur-md rounded-2xl lg:rounded-[1.6vw] p-4 sm:p-6 lg:p-[1.5vw] shadow-md border border-pink-100 grid grid-cols-1 sm:grid-cols-4 gap-[0.8vw] items-center"
+                  className="lg:col-span-8 bg-white/90 backdrop-blur-md rounded-2xl lg:rounded-[1.6vw] p-4 sm:p-6 lg:p-[1.5vw] shadow-md border border-pink-100 grid grid-cols-1 sm:grid-cols-4 gap-3 lg:gap-[0.8vw] items-center"
                 >
                   
                   {/* Select 1: Destination */}

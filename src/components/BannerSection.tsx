@@ -193,8 +193,8 @@ export default function BannerSection() {
         className="absolute inset-0 w-full h-full pointer-events-none z-0"
       />
 
-      {/* Center Container with max-w-[65vw] strictly for the Card Banner */}
-      <div className="relative w-full max-w-[65vw] flex items-center justify-center z-10 px-[1vw]">
+      {/* Center Container with max-w-[65vw] on desktop, wider on mobile */}
+      <div className="relative w-full max-w-[92vw] md:max-w-[65vw] flex items-center justify-center z-10 px-3 md:px-[1vw]">
         {/* Main Banner Image Container - Smooth Spring Entrance from Right Side */}
         <Link
           href="/explore"
@@ -208,14 +208,14 @@ export default function BannerSection() {
             transition:
               "transform 1.05s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.85s ease-out, filter 0.75s ease-out",
           }}
-          className="relative z-10 w-full overflow-hidden rounded-[2vw] shadow-[0_1vw_3vw_rgba(255,42,117,0.2)] group transition-transform duration-500 hover:scale-[1.01] block cursor-pointer"
+          className="relative z-10 w-full overflow-hidden rounded-2xl md:rounded-[2vw] shadow-[0_1vw_3vw_rgba(255,42,117,0.2)] group transition-transform duration-500 hover:scale-[1.01] block cursor-pointer"
         >
           <Image
             src="/Home/banner.webp"
             alt="The Wow World Banner"
             width={1920}
             height={600}
-            className="w-full h-auto object-cover rounded-[2vw]"
+            className="w-full h-auto object-cover rounded-2xl md:rounded-[2vw]"
             priority={false}
             unoptimized
           />

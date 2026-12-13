@@ -138,7 +138,7 @@ export default function Footer() {
             filter: frameVisible ? "blur(0px)" : "blur(6px)",
             transition: "transform 0.9s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.8s ease-out, filter 0.7s ease-out",
           }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[3.5vw] p-[3vw] rounded-3xl bg-white/[0.02] backdrop-blur-md border border-pink-500/15 shadow-[0_10px_40px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.1)] mb-[4vh]"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 p-6 md:gap-[3.5vw] md:p-[3vw] rounded-3xl bg-white/[0.02] backdrop-blur-md border border-pink-500/15 shadow-[0_10px_40px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.1)] mb-[4vh]"
         >
           {/* Column 1: Brand Info & Socials */}
           <div
@@ -166,7 +166,7 @@ export default function Footer() {
                     priority
                   />
                 </div>
-                <div className="flex flex-col text-[0.88vw] font-bold leading-none">
+                <div className="flex flex-col text-xs md:text-[0.88vw] font-bold leading-none">
                   <span
                     className="tracking-widest uppercase bg-clip-text text-transparent"
                     style={{
@@ -196,7 +196,7 @@ export default function Footer() {
             </p>
 
             {/* Social Media Dark Neon Glass Buttons */}
-            <div className="flex items-center gap-[0.8vw] mt-[0.5vh]">
+            <div className="flex items-center gap-3 md:gap-[0.8vw] mt-[0.5vh]">
               {[
                 { icon: "ph:facebook-logo-bold", href: "https://facebook.com", label: "Facebook" },
                 { icon: "ph:x-logo-bold", href: "https://x.com", label: "Twitter" },
@@ -318,7 +318,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 title="View on Google Maps"
-                className="flex items-start gap-[0.8vw] group hover:text-white transition-all cursor-pointer"
+                className="flex items-start gap-3 md:gap-[0.8vw] group hover:text-white transition-all cursor-pointer"
               >
                 <div className="w-8 h-8 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:border-[#FF2A75] group-hover:bg-[#FF2A75]/20 transition-all duration-300">
                   <Icon icon="ph:map-pin-fill" className="text-[#FF2A75] w-4 h-4 drop-shadow-[0_0_6px_rgba(255,42,117,0.8)]" />
@@ -329,7 +329,7 @@ export default function Footer() {
               </a>
 
               {/* Phone */}
-              <a href="tel:+919384589936" className="flex items-center gap-[0.8vw] group hover:text-white transition-all font-semibold">
+              <a href="tel:+919384589936" className="flex items-center gap-3 md:gap-[0.8vw] group hover:text-white transition-all font-semibold">
                 <div className="w-8 h-8 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center flex-shrink-0 group-hover:border-[#FF2A75] group-hover:bg-[#FF2A75]/20 transition-all duration-300">
                   <Icon icon="ph:phone-fill" className="text-[#FF2A75] w-4 h-4 drop-shadow-[0_0_6px_rgba(255,42,117,0.8)]" />
                 </div>
@@ -337,7 +337,7 @@ export default function Footer() {
               </a>
 
               {/* Email */}
-              <a href="mailto:info@thewowworld.com" className="flex items-center gap-[0.8vw] group hover:text-white transition-all font-semibold">
+              <a href="mailto:info@thewowworld.com" className="flex items-center gap-3 md:gap-[0.8vw] group hover:text-white transition-all font-semibold">
                 <div className="w-8 h-8 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center flex-shrink-0 group-hover:border-[#FF2A75] group-hover:bg-[#FF2A75]/20 transition-all duration-300">
                   <Icon icon="ph:envelope-fill" className="text-[#FF2A75] w-4 h-4 drop-shadow-[0_0_6px_rgba(255,42,117,0.8)]" />
                 </div>
