@@ -41,38 +41,42 @@ export default function ChatList({ items, onAskDetails }: ChatListProps) {
         return (
           <div
             key={item.id}
-            className="p-3.5 flex items-center gap-3.5 hover:bg-[#18181B]/70 transition-colors"
+            className="p-3 sm:p-3.5 flex flex-col sm:flex-row sm:items-center gap-3 hover:bg-[#18181B]/70 transition-colors"
           >
-            {item.image && (
-              <img
-                src={item.image}
-                alt={item.title}
-                className="w-16 h-16 rounded-xl object-cover shrink-0 border border-[#27272A]"
-              />
-            )}
+            <div className="flex items-center gap-3 flex-1 min-w-0">
+              {item.image && (
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-cover shrink-0 border border-[#27272A]"
+                />
+              )}
 
-            <div className="flex-1 min-w-0">
-              <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.15em] text-[#A1A1AA]">
-                <span className="truncate">{item.subtitle || "Experience"}</span>
-                {item.rating && (
-                  <span className="text-[#E4E4E7] flex items-center gap-0.5 shrink-0">
-                    · <Icon icon="lucide:star" className="w-3 h-3 text-[#FF85B3]" /> {item.rating}
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.14em] text-[#A1A1AA]">
+                  <span className="truncate">{item.subtitle || "Experience"}</span>
+                  {item.rating && (
+                    <span className="text-[#E4E4E7] flex items-center gap-0.5 shrink-0">
+                      · <Icon icon="lucide:star" className="w-3 h-3 text-[#FF85B3]" /> {item.rating}
+                    </span>
+                  )}
+                </div>
+                <h4 className="text-sm font-semibold text-white truncate mt-0.5">{item.title}</h4>
+                <div className="flex items-center gap-2 text-xs text-[#A1A1AA] mt-0.5">
+                  <span className="text-white font-semibold">
+                    ₹{(item.price || 0).toLocaleString("en-IN")}
                   </span>
-                )}
-              </div>
-              <h4 className="text-sm font-semibold text-white truncate mt-0.5">{item.title}</h4>
-              <div className="flex items-center gap-2 text-xs text-[#A1A1AA] mt-0.5">
-                <span className="text-white font-semibold">₹{(item.price || 0).toLocaleString("en-IN")}</span>
-                {item.meta && <span className="truncate text-[#71717A]">· {item.meta}</span>}
+                  {item.meta && <span className="truncate text-[#71717A]">· {item.meta}</span>}
+                </div>
               </div>
             </div>
 
-            <div className="flex items-center gap-1.5 shrink-0">
+            <div className="flex items-center justify-end gap-2 shrink-0 pl-17 sm:pl-0">
               {onAskDetails && (
                 <button
                   type="button"
                   onClick={() => onAskDetails(`Tell me more about ${item.title}`)}
-                  className="px-2.5 py-1.5 rounded-lg bg-[#18181B] hover:bg-[#27272A] text-[#D4D4D8] border border-[#27272A] text-xs cursor-pointer"
+                  className="px-3 py-1.5 rounded-lg bg-[#18181B] hover:bg-[#27272A] text-[#D4D4D8] border border-[#27272A] text-xs cursor-pointer"
                 >
                   Details
                 </button>
@@ -81,7 +85,7 @@ export default function ChatList({ items, onAskDetails }: ChatListProps) {
                 type="button"
                 onClick={() => handleAdd(item)}
                 disabled={isAdding}
-                className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition-colors ${
+                className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition-colors ${
                   isAdded
                     ? "bg-[#27272A] text-[#FBCFE8]"
                     : "bg-white hover:bg-[#FBCFE8] text-black"
